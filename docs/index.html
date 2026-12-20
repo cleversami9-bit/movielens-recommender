@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MovieLens recommender — offline evaluation demo</title>
+<style>
+  :root { --ink:#14181f; --muted:#5d6b7a; --line:#e2e8ef; --accent:#7a3ea1; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:#f6f8fa; color:var(--ink);
+         font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:1020px; margin:0 auto; padding:32px 20px 72px; }
+  h1 { font-size:27px; margin:0 0 6px; }
+  .sub { color:var(--muted); margin:0 0 26px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:20px; margin-bottom:20px; }
+  h2 { font-size:17px; margin:0 0 12px; }
+  select { padding:8px 10px; border:1px solid var(--line); border-radius:8px; font-size:15px; background:#fff; }
+  ol { margin:0; padding-left:22px; }
+  li { margin:5px 0; }
+  .meta { color:var(--muted); font-size:13px; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  @media (max-width:820px) { .cols { grid-template-columns:1fr; } }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th,td { text-align:left; padding:7px 9px; border-bottom:1px solid var(--line); }
+  th { color:var(--muted); font-weight:600; }
+  td.best { font-weight:700; color:var(--accent); }
+  .tag { display:inline-block; font-size:12px; color:var(--muted); }
+</style>
+</head>
+<body>
+<main>
+  <h1>MovieLens recommender</h1>
+  <p class="sub">Recommendations computed offline by the trained SVD model on the public
+  MovieLens small dataset (100,836 ratings, 610 users). <span dir="rtl" lang="ar">توصيات محسوبة من نموذج مدرَّب على بيانات حقيقية</span></p>
+
+  <section class="card">
+    <h2>Pick a user</h2>
+    <select id="userSelect"></select>
+    <p class="meta" id="userMeta"></p>
+    <div class="cols">
+      <div>
+        <h2 style="margin-top:18px">Recently rated</h2>
+        <ol id="history"></ol>
+      </div>
+      <div>
+        <h2 style="margin-top:18px">Top 10 recommendations</h2>
+        <ol id="recs"></ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Offline evaluation (leave-last-10-out)</h2>
+    <table id="metrics"><thead></thead><tbody></tbody></table>
+    <p class="meta" id="protocol"></p>
+  </section>
+
+  <section class="card">
+    <h2>Because you watched…</h2>
+    <div class="cols">
+      <div><select id="movieSelect"></select></div>
+      <div><ol id="similar"></ol></div>
+    </div>
+  </section>
+
+  <p class="meta">Every list on this page is read from <code>docs/demo.json</code>, written by
+  <code>python -m recsys build</code>. Nothing is generated in the browser and no item is invented:
+  titles come from <code>movies.csv</code>.</p>
+</main>
+<script>
+let data = null;
+const el = id => document.getElementById(id);
+
+function renderUser(userId) {
+  const user = data.users.find(u => u.userId === Number(userId));
+  if (!user) return;
+  el("userMeta").textContent = `user ${user.userId} — ${user.recently_rated.length} recent ratings shown, ${data.k} recommendations`;
+  el("history").innerHTML = user.recently_rated
+    .map(m => `<li>${m.title} <span class="tag">${m.genres}</span></li>`).join("");
+  el("recs").innerHTML = user.recommendations
+    .map(m => `<li>${m.title} <span class="tag">${m.genres}</span></li>`).join("");
+}
+
+function renderSimilar(movieId) {
+  const entry = data.similar.find(s => s.movie.movieId === Number(movieId));
+  el("similar").innerHTML = entry
+    ? entry.also_liked.map(m => `<li>${m.title}</li>`).join("")
+    : "<li>no neighbours</li>";
+}
+
+function renderMetrics() {
+  const keys = ["recall@10", "ndcg@10", "map@10", "coverage"];
+  const head = el("metrics").querySelector("thead");
+  const body = el("metrics").querySelector("tbody");
+  head.innerHTML = "<tr><th>model</th>" + keys.map(k => `<th>${k}</th>`).join("") + "</tr>";
+  const best = {};
+  keys.forEach(k => {
+    best[k] = Math.max(...data.metrics.map(row => row[k] || 0));
+  });
+  body.innerHTML = data.metrics.map(row => {
+    const cells = keys.map(k => {
+      const value = (row[k] === undefined) ? "—" : row[k].toFixed(4);
+      const cls = (row[k] !== undefined && row[k] === best[k]) ? ' class="best"' : "";
+      return `<td${cls}>${value}</td>`;
+    }).join("");
+    return `<tr><td>${row.model}</td>${cells}</tr>`;
+  }).join("");
+  el("protocol").textContent = `${data.dataset.users_evaluated} users evaluated · ${data.dataset.ratings.toLocaleString()} ratings · ${data.dataset.movies_in_catalogue.toLocaleString()} movies in catalogue · shipping model: ${data.shipping_model}`;
+}
+
+fetch("demo.json").then(r => r.json()).then(json => {
+  data = json;
+  el("userSelect").innerHTML = data.users.map(u => `<option value="${u.userId}">user ${u.userId}</option>`).join("");
+  el("movieSelect").innerHTML = data.similar.map(s => `<option value="${s.movie.movieId}">${s.movie.title}</option>`).join("");
+  el("userSelect").addEventListener("change", e => renderUser(e.target.value));
+  el("movieSelect").addEventListener("change", e => renderSimilar(e.target.value));
+  renderUser(data.users[0].userId);
+  renderSimilar(data.similar[0].movie.movieId);
+  renderMetrics();
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,5112 @@
+{
+ "dataset": {
+  "ratings": 100836,
+  "users": 610,
+  "movies_rated": 9724,
+  "movies_in_catalogue": 9742,
+  "mean_rating": 3.502,
+  "sparsity": 0.983,
+  "train_ratings": 94736,
+  "test_ratings": 6100,
+  "users_evaluated": 610
+ },
+ "metrics": [
+  {
+   "model": "popularity",
+   "users_evaluated": 610,
+   "recall@10": 0.0426,
+   "precision@10": 0.0426,
+   "ndcg@10": 0.0474,
+   "map@10": 0.0194,
+   "coverage": 0.0124
+  },
+  {
+   "model": "item_item_cf",
+   "users_evaluated": 610,
+   "recall@10": 0.0561,
+   "precision@10": 0.0561,
+   "ndcg@10": 0.057,
+   "map@10": 0.0232,
+   "coverage": 0.0485
+  },
+  {
+   "model": "svd",
+   "users_evaluated": 610,
+   "recall@10": 0.061,
+   "precision@10": 0.061,
+   "ndcg@10": 0.0656,
+   "map@10": 0.0277,
+   "coverage": 0.0689
+  }
+ ],
+ "k": 10,
+ "shipping_model": "svd",
+ "users": [
+  {
+   "userId": 1,
+   "recently_rated": [
+    {
+     "movieId": 1224,
+     "title": "Henry V (1989)",
+     "genres": "Action|Drama|Romance|War"
+    },
+    {
+     "movieId": 151,
+     "title": "Rob Roy (1995)",
+     "genres": "Action|Drama|Romance|War"
+    },
+    {
+     "movieId": 3448,
+     "title": "Good Morning, Vietnam (1987)",
+     "genres": "Comedy|Drama|War"
+    },
+    {
+     "movieId": 780,
+     "title": "Independence Day (a.k.a. ID4) (1996)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 1298,
+     "title": "Pink Floyd: The Wall (1982)",
+     "genres": "Drama|Musical"
+    },
+    {
+     "movieId": 3053,
+     "title": "Messenger: The Story of Joan of Arc, The (1999)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 157,
+     "title": "Canadian Bacon (1995)",
+     "genres": "Comedy|War"
+    },
+    {
+     "movieId": 1445,
+     "title": "McHale's Navy (1997)",
+     "genres": "Comedy|War"
+    },
+    {
+     "movieId": 553,
+     "title": "Tombstone (1993)",
+     "genres": "Action|Drama|Western"
+    },
+    {
+     "movieId": 2478,
+     "title": "¡Three Amigos! (1986)",
+     "genres": "Comedy|Western"
+    },
+    {
+     "movieId": 2012,
+     "title": "Back to the Future Part III (1990)",
+     "genres": "Adventure|Comedy|Sci-Fi|Western"
+    },
+    {
+     "movieId": 2492,
+     "title": "20 Dates (1998)",
+     "genres": "Comedy|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 589,
+     "title": "Terminator 2: Judgment Day (1991)",
+     "genres": "Action|Sci-Fi"
+    },
+    {
+     "movieId": 1200,
+     "title": "Aliens (1986)",
+     "genres": "Action|Adventure|Horror|Sci-Fi"
+    },
+    {
+     "movieId": 2762,
+     "title": "Sixth Sense, The (1999)",
+     "genres": "Drama|Horror|Mystery"
+    },
+    {
+     "movieId": 1036,
+     "title": "Die Hard (1988)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 858,
+     "title": "Godfather, The (1972)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 1968,
+     "title": "Breakfast Club, The (1985)",
+     "genres": "Comedy|Drama"
+    },
+    {
+     "movieId": 2918,
+     "title": "Ferris Bueller's Day Off (1986)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 1391,
+     "title": "Mars Attacks! (1996)",
+     "genres": "Action|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 1527,
+     "title": "Fifth Element, The (1997)",
+     "genres": "Action|Adventure|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 1387,
+     "title": "Jaws (1975)",
+     "genres": "Action|Horror"
+    }
+   ]
+  },
+  {
+   "userId": 2,
+   "recently_rated": [
+    {
+     "movieId": 333,
+     "title": "Tommy Boy (1995)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 48516,
+     "title": "Departed, The (2006)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 58559,
+     "title": "Dark Knight, The (2008)",
+     "genres": "Action|Crime|Drama|IMAX"
+    },
+    {
+     "movieId": 109487,
+     "title": "Interstellar (2014)",
+     "genres": "Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 68157,
+     "title": "Inglourious Basterds (2009)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 86345,
+     "title": "Louis C.K.: Hilarious (2010)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 80906,
+     "title": "Inside Job (2010)",
+     "genres": "Documentary"
+    },
+    {
+     "movieId": 89774,
+     "title": "Warrior (2011)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1704,
+     "title": "Good Will Hunting (1997)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 122882,
+     "title": "Mad Max: Fury Road (2015)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 114060,
+     "title": "The Drop (2014)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 80489,
+     "title": "Town, The (2010)",
+     "genres": "Crime|Drama|Thriller"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 2959,
+     "title": "Fight Club (1999)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 2571,
+     "title": "Matrix, The (1999)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    },
+    {
+     "movieId": 2329,
+     "title": "American History X (1998)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 7153,
+     "title": "Lord of the Rings: The Return of the King, The (2003)",
+     "genres": "Action|Adventure|Drama|Fantasy"
+    },
+    {
+     "movieId": 50,
+     "title": "Usual Suspects, The (1995)",
+     "genres": "Crime|Mystery|Thriller"
+    },
+    {
+     "movieId": 2858,
+     "title": "American Beauty (1999)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 80463,
+     "title": "Social Network, The (2010)",
+     "genres": "Drama"
+    }
+   ]
+  },
+  {
+   "userId": 3,
+   "recently_rated": [
+    {
+     "movieId": 3024,
+     "title": "Piranha (1978)",
+     "genres": "Horror|Sci-Fi"
+    },
+    {
+     "movieId": 72378,
+     "title": "2012 (2009)",
+     "genres": "Action|Drama|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 2018,
+     "title": "Bambi (1942)",
+     "genres": "Animation|Children|Drama"
+    },
+    {
+     "movieId": 1302,
+     "title": "Field of Dreams (1989)",
+     "genres": "Children|Drama|Fantasy"
+    },
+    {
+     "movieId": 6238,
+     "title": "Green Card (1990)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 1124,
+     "title": "On Golden Pond (1981)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 688,
+     "title": "Operation Dumbo Drop (1995)",
+     "genres": "Action|Adventure|Comedy|War"
+    },
+    {
+     "movieId": 3949,
+     "title": "Requiem for a Dream (2000)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 2090,
+     "title": "Rescuers, The (1977)",
+     "genres": "Adventure|Animation|Children|Crime|Drama"
+    },
+    {
+     "movieId": 527,
+     "title": "Schindler's List (1993)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 5048,
+     "title": "Snow Dogs (2002)",
+     "genres": "Adventure|Children|Comedy"
+    },
+    {
+     "movieId": 2424,
+     "title": "You've Got Mail (1998)",
+     "genres": "Comedy|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 1994,
+     "title": "Poltergeist (1982)",
+     "genres": "Horror|Thriller"
+    },
+    {
+     "movieId": 1200,
+     "title": "Aliens (1986)",
+     "genres": "Action|Adventure|Horror|Sci-Fi"
+    },
+    {
+     "movieId": 1214,
+     "title": "Alien (1979)",
+     "genres": "Horror|Sci-Fi"
+    },
+    {
+     "movieId": 608,
+     "title": "Fargo (1996)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 1387,
+     "title": "Jaws (1975)",
+     "genres": "Action|Horror"
+    },
+    {
+     "movieId": 924,
+     "title": "2001: A Space Odyssey (1968)",
+     "genres": "Adventure|Drama|Sci-Fi"
+    },
+    {
+     "movieId": 2529,
+     "title": "Planet of the Apes (1968)",
+     "genres": "Action|Drama|Sci-Fi"
+    },
+    {
+     "movieId": 1374,
+     "title": "Star Trek II: The Wrath of Khan (1982)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 1090,
+     "title": "Platoon (1986)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 1213,
+     "title": "Goodfellas (1990)",
+     "genres": "Crime|Drama"
+    }
+   ]
+  },
+  {
+   "userId": 4,
+   "recently_rated": [
+    {
+     "movieId": 4765,
+     "title": "L.I.E. (2001)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 4881,
+     "title": "Man Who Wasn't There, The (2001)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 4252,
+     "title": "Circle, The (Dayereh) (2000)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 4308,
+     "title": "Moulin Rouge (2001)",
+     "genres": "Drama|Musical|Romance"
+    },
+    {
+     "movieId": 4902,
+     "title": "Devil's Backbone, The (Espinazo del diablo, El) (2001)",
+     "genres": "Drama|Fantasy|Horror|Thriller|War"
+    },
+    {
+     "movieId": 4347,
+     "title": "Divided We Fall (Musíme si pomáhat) (2000)",
+     "genres": "Comedy|Drama"
+    },
+    {
+     "movieId": 4641,
+     "title": "Ghost World (2001)",
+     "genres": "Comedy|Drama"
+    },
+    {
+     "movieId": 4273,
+     "title": "Under the Sand (2000)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 4381,
+     "title": "Closet, The (Placard, Le) (2001)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 4741,
+     "title": "Together (Tillsammans) (2000)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 4896,
+     "title": "Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone) (2001)",
+     "genres": "Adventure|Children|Fantasy"
+    },
+    {
+     "movieId": 4246,
+     "title": "Bridget Jones's Diary (2001)",
+     "genres": "Comedy|Drama|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 1,
+     "title": "Toy Story (1995)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 2396,
+     "title": "Shakespeare in Love (1998)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 858,
+     "title": "Godfather, The (1972)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 50,
+     "title": "Usual Suspects, The (1995)",
+     "genres": "Crime|Mystery|Thriller"
+    },
+    {
+     "movieId": 527,
+     "title": "Schindler's List (1993)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 778,
+     "title": "Trainspotting (1996)",
+     "genres": "Comedy|Crime|Drama"
+    },
+    {
+     "movieId": 4973,
+     "title": "Amelie (Fabuleux destin d'Amélie Poulain, Le) (2001)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 1208,
+     "title": "Apocalypse Now (1979)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)",
+     "genres": "Crime|Drama"
+    }
+   ]
+  },
+  {
+   "userId": 5,
+   "recently_rated": [
+    {
+     "movieId": 36,
+     "title": "Dead Man Walking (1995)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 232,
+     "title": "Eat Drink Man Woman (Yin shi nan nu) (1994)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 253,
+     "title": "Interview with the Vampire: The Vampire Chronicles (1994)",
+     "genres": "Drama|Horror"
+    },
+    {
+     "movieId": 410,
+     "title": "Addams Family Values (1993)",
+     "genres": "Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 596,
+     "title": "Pinocchio (1940)",
+     "genres": "Animation|Children|Fantasy|Musical"
+    },
+    {
+     "movieId": 266,
+     "title": "Legends of the Fall (1994)",
+     "genres": "Drama|Romance|War|Western"
+    },
+    {
+     "movieId": 290,
+     "title": "Once Were Warriors (1994)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 475,
+     "title": "In the Name of the Father (1993)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 534,
+     "title": "Shadowlands (1993)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 247,
+     "title": "Heavenly Creatures (1994)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 300,
+     "title": "Quiz Show (1994)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 474,
+     "title": "In the Line of Fire (1993)",
+     "genres": "Action|Thriller"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    },
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 161,
+     "title": "Crimson Tide (1995)",
+     "genres": "Drama|Thriller|War"
+    },
+    {
+     "movieId": 165,
+     "title": "Die Hard: With a Vengeance (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 454,
+     "title": "Firm, The (1993)",
+     "genres": "Drama|Thriller"
+    },
+    {
+     "movieId": 377,
+     "title": "Speed (1994)",
+     "genres": "Action|Romance|Thriller"
+    },
+    {
+     "movieId": 434,
+     "title": "Cliffhanger (1993)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 292,
+     "title": "Outbreak (1995)",
+     "genres": "Action|Drama|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 231,
+     "title": "Dumb & Dumber (Dumb and Dumber) (1994)",
+     "genres": "Adventure|Comedy"
+    }
+   ]
+  },
+  {
+   "userId": 6,
+   "recently_rated": [
+    {
+     "movieId": 1042,
+     "title": "That Thing You Do! (1996)",
+     "genres": "Comedy|Drama"
+    },
+    {
+     "movieId": 986,
+     "title": "Fly Away Home (1996)",
+     "genres": "Adventure|Children"
+    },
+    {
+     "movieId": 795,
+     "title": "Somebody to Love (1994)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1004,
+     "title": "Glimmer Man, The (1996)",
+     "genres": "Action|Thriller"
+    },
+    {
+     "movieId": 981,
+     "title": "Dangerous Ground (1997)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1064,
+     "title": "Aladdin and the King of Thieves (1996)",
+     "genres": "Animation|Children|Comedy|Fantasy|Musical|Romance"
+    },
+    {
+     "movieId": 1006,
+     "title": "Chamber, The (1996)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1049,
+     "title": "Ghost and the Darkness, The (1996)",
+     "genres": "Action|Adventure"
+    },
+    {
+     "movieId": 979,
+     "title": "Nothing Personal (1995)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 991,
+     "title": "Michael Collins (1996)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1061,
+     "title": "Sleepers (1996)",
+     "genres": "Thriller"
+    },
+    {
+     "movieId": 780,
+     "title": "Independence Day (a.k.a. ID4) (1996)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 648,
+     "title": "Mission: Impossible (1996)",
+     "genres": "Action|Adventure|Mystery|Thriller"
+    },
+    {
+     "movieId": 1,
+     "title": "Toy Story (1995)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 733,
+     "title": "Rock, The (1996)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 786,
+     "title": "Eraser (1996)",
+     "genres": "Action|Drama|Thriller"
+    },
+    {
+     "movieId": 300,
+     "title": "Quiz Show (1994)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 788,
+     "title": "Nutty Professor, The (1996)",
+     "genres": "Comedy|Fantasy|Romance|Sci-Fi"
+    },
+    {
+     "movieId": 39,
+     "title": "Clueless (1995)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 551,
+     "title": "Nightmare Before Christmas, The (1993)",
+     "genres": "Animation|Children|Fantasy|Musical"
+    },
+    {
+     "movieId": 420,
+     "title": "Beverly Hills Cop III (1994)",
+     "genres": "Action|Comedy|Crime|Thriller"
+    },
+    {
+     "movieId": 173,
+     "title": "Judge Dredd (1995)",
+     "genres": "Action|Crime|Sci-Fi"
+    }
+   ]
+  },
+  {
+   "userId": 7,
+   "recently_rated": [
+    {
+     "movieId": 3994,
+     "title": "Unbreakable (2000)",
+     "genres": "Drama|Sci-Fi"
+    },
+    {
+     "movieId": 8783,
+     "title": "Village, The (2004)",
+     "genres": "Drama|Mystery|Thriller"
+    },
+    {
+     "movieId": 4844,
+     "title": "Bandits (2001)",
+     "genres": "Comedy|Crime|Romance"
+    },
+    {
+     "movieId": 48783,
+     "title": "Flags of Our Fathers (2006)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 37741,
+     "title": "Capote (2005)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 49272,
+     "title": "Casino Royale (2006)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 48516,
+     "title": "Departed, The (2006)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 49824,
+     "title": "Dreamgirls (2006)",
+     "genres": "Drama|Musical"
+    },
+    {
+     "movieId": 7155,
+     "title": "Calendar Girls (2003)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 48997,
+     "title": "Perfume: The Story of a Murderer (2006)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 49278,
+     "title": "Déjà Vu (Deja Vu) (2006)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 49286,
+     "title": "Holiday, The (2006)",
+     "genres": "Comedy|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 2571,
+     "title": "Matrix, The (1999)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 1580,
+     "title": "Men in Black (a.k.a. MIB) (1997)",
+     "genres": "Action|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 1198,
+     "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+     "genres": "Action|Adventure"
+    },
+    {
+     "movieId": 5418,
+     "title": "Bourne Identity, The (2002)",
+     "genres": "Action|Mystery|Thriller"
+    },
+    {
+     "movieId": 1291,
+     "title": "Indiana Jones and the Last Crusade (1989)",
+     "genres": "Action|Adventure"
+    },
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 1721,
+     "title": "Titanic (1997)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 3996,
+     "title": "Crouching Tiger, Hidden Dragon (Wo hu cang long) (2000)",
+     "genres": "Action|Drama|Romance"
+    },
+    {
+     "movieId": 6377,
+     "title": "Finding Nemo (2003)",
+     "genres": "Adventure|Animation|Children|Comedy"
+    },
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)",
+     "genres": "Action|Drama|War"
+    }
+   ]
+  },
+  {
+   "userId": 8,
+   "recently_rated": [
+    {
+     "movieId": 527,
+     "title": "Schindler's List (1993)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 539,
+     "title": "Sleepless in Seattle (1993)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 597,
+     "title": "Pretty Woman (1990)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 236,
+     "title": "French Kiss (1995)",
+     "genres": "Action|Comedy|Romance"
+    },
+    {
+     "movieId": 282,
+     "title": "Nell (1994)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 357,
+     "title": "Four Weddings and a Funeral (1994)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 2,
+     "title": "Jumanji (1995)",
+     "genres": "Adventure|Children|Fantasy"
+    },
+    {
+     "movieId": 11,
+     "title": "American President, The (1995)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 186,
+     "title": "Nine Months (1995)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 252,
+     "title": "I.Q. (1994)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 141,
+     "title": "Birdcage, The (1996)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 235,
+     "title": "Ed Wood (1994)",
+     "genres": "Comedy|Drama"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 344,
+     "title": "Ace Ventura: Pet Detective (1994)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 588,
+     "title": "Aladdin (1992)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical"
+    },
+    {
+     "movieId": 165,
+     "title": "Die Hard: With a Vengeance (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 349,
+     "title": "Clear and Present Danger (1994)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 434,
+     "title": "Cliffhanger (1993)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 161,
+     "title": "Crimson Tide (1995)",
+     "genres": "Drama|Thriller|War"
+    },
+    {
+     "movieId": 595,
+     "title": "Beauty and the Beast (1991)",
+     "genres": "Animation|Children|Fantasy|Musical|Romance|IMAX"
+    },
+    {
+     "movieId": 316,
+     "title": "Stargate (1994)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 589,
+     "title": "Terminator 2: Judgment Day (1991)",
+     "genres": "Action|Sci-Fi"
+    },
+    {
+     "movieId": 329,
+     "title": "Star Trek: Generations (1994)",
+     "genres": "Adventure|Drama|Sci-Fi"
+    }
+   ]
+  },
+  {
+   "userId": 9,
+   "recently_rated": [
+    {
+     "movieId": 5893,
+     "title": "Last Seduction, The (1994)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 5965,
+     "title": "Duellists, The (1977)",
+     "genres": "Action|War"
+    },
+    {
+     "movieId": 2011,
+     "title": "Back to the Future Part II (1989)",
+     "genres": "Adventure|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 2877,
+     "title": "Tommy (1975)",
+     "genres": "Musical"
+    },
+    {
+     "movieId": 4131,
+     "title": "Making Mr. Right (1987)",
+     "genres": "Comedy|Romance|Sci-Fi"
+    },
+    {
+     "movieId": 2012,
+     "title": "Back to the Future Part III (1990)",
+     "genres": "Adventure|Comedy|Sci-Fi|Western"
+    },
+    {
+     "movieId": 5843,
+     "title": "Toy Soldiers (1991)",
+     "genres": "Action|Drama"
+    },
+    {
+     "movieId": 5988,
+     "title": "Quicksilver (1986)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 6044,
+     "title": "Blind Date (1984)",
+     "genres": "Horror|Thriller"
+    },
+    {
+     "movieId": 5841,
+     "title": "Return to the Blue Lagoon (1991)",
+     "genres": "Adventure|Romance"
+    },
+    {
+     "movieId": 5891,
+     "title": "I Spit on Your Grave (Day of the Woman) (1978)",
+     "genres": "Horror|Thriller"
+    },
+    {
+     "movieId": 5962,
+     "title": "Body of Evidence (1993)",
+     "genres": "Drama|Thriller"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 260,
+     "title": "Star Wars: Episode IV - A New Hope (1977)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 7153,
+     "title": "Lord of the Rings: The Return of the King, The (2003)",
+     "genres": "Action|Adventure|Drama|Fantasy"
+    },
+    {
+     "movieId": 1196,
+     "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 1210,
+     "title": "Star Wars: Episode VI - Return of the Jedi (1983)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 5349,
+     "title": "Spider-Man (2002)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 1291,
+     "title": "Indiana Jones and the Last Crusade (1989)",
+     "genres": "Action|Adventure"
+    },
+    {
+     "movieId": 4306,
+     "title": "Shrek (2001)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy|Romance"
+    },
+    {
+     "movieId": 3793,
+     "title": "X-Men (2000)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 4896,
+     "title": "Harry Potter and the Sorcerer's Stone (a.k.a. Harry Potter and the Philosopher's Stone) (2001)",
+     "genres": "Adventure|Children|Fantasy"
+    },
+    {
+     "movieId": 4886,
+     "title": "Monsters, Inc. (2001)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    }
+   ]
+  },
+  {
+   "userId": 10,
+   "recently_rated": [
+    {
+     "movieId": 88810,
+     "title": "Help, The (2011)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 7451,
+     "title": "Mean Girls (2004)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 81847,
+     "title": "Tangled (2010)",
+     "genres": "Animation|Children|Comedy|Fantasy|Musical|Romance|IMAX"
+    },
+    {
+     "movieId": 5066,
+     "title": "Walk to Remember, A (2002)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 80549,
+     "title": "Easy A (2010)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 95543,
+     "title": "Ice Age 4: Continental Drift (2012)",
+     "genres": "Adventure|Animation|Comedy"
+    },
+    {
+     "movieId": 51834,
+     "title": "Becoming Jane (2007)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 7149,
+     "title": "Something's Gotta Give (2003)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 72330,
+     "title": "Private Lives of Pippa Lee, The (2009)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 47099,
+     "title": "Pursuit of Happyness, The (2006)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 7293,
+     "title": "50 First Dates (2004)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 1088,
+     "title": "Dirty Dancing (1987)",
+     "genres": "Drama|Musical|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 79132,
+     "title": "Inception (2010)",
+     "genres": "Action|Crime|Drama|Mystery|Sci-Fi|Thriller|IMAX"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 6539,
+     "title": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+     "genres": "Action|Adventure|Comedy|Fantasy"
+    },
+    {
+     "movieId": 4973,
+     "title": "Amelie (Fabuleux destin d'Amélie Poulain, Le) (2001)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 60069,
+     "title": "WALL·E (2008)",
+     "genres": "Adventure|Animation|Children|Romance|Sci-Fi"
+    },
+    {
+     "movieId": 4963,
+     "title": "Ocean's Eleven (2001)",
+     "genres": "Crime|Thriller"
+    },
+    {
+     "movieId": 4226,
+     "title": "Memento (2000)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 4886,
+     "title": "Monsters, Inc. (2001)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 5989,
+     "title": "Catch Me If You Can (2002)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 68157,
+     "title": "Inglourious Basterds (2009)",
+     "genres": "Action|Drama|War"
+    }
+   ]
+  },
+  {
+   "userId": 11,
+   "recently_rated": [
+    {
+     "movieId": 529,
+     "title": "Searching for Bobby Fischer (1993)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1784,
+     "title": "As Good as It Gets (1997)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    },
+    {
+     "movieId": 1693,
+     "title": "Amistad (1997)",
+     "genres": "Drama|Mystery"
+    },
+    {
+     "movieId": 1704,
+     "title": "Good Will Hunting (1997)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 36,
+     "title": "Dead Man Walking (1995)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 1358,
+     "title": "Sling Blade (1996)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1584,
+     "title": "Contact (1997)",
+     "genres": "Drama|Sci-Fi"
+    },
+    {
+     "movieId": 1923,
+     "title": "There's Something About Mary (1998)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 2027,
+     "title": "Jane Austen's Mafia! (1998)",
+     "genres": "Comedy|Crime"
+    },
+    {
+     "movieId": 368,
+     "title": "Maverick (1994)",
+     "genres": "Adventure|Comedy|Western"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 592,
+     "title": "Batman (1989)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 590,
+     "title": "Dances with Wolves (1990)",
+     "genres": "Adventure|Drama|Western"
+    },
+    {
+     "movieId": 527,
+     "title": "Schindler's List (1993)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 316,
+     "title": "Stargate (1994)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 588,
+     "title": "Aladdin (1992)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical"
+    },
+    {
+     "movieId": 367,
+     "title": "Mask, The (1994)",
+     "genres": "Action|Comedy|Crime|Fantasy"
+    },
+    {
+     "movieId": 161,
+     "title": "Crimson Tide (1995)",
+     "genres": "Drama|Thriller|War"
+    },
+    {
+     "movieId": 2571,
+     "title": "Matrix, The (1999)",
+     "genres": "Action|Sci-Fi|Thriller"
+    }
+   ]
+  },
+  {
+   "userId": 12,
+   "recently_rated": [
+    {
+     "movieId": 1265,
+     "title": "Groundhog Day (1993)",
+     "genres": "Comedy|Fantasy|Romance"
+    },
+    {
+     "movieId": 6942,
+     "title": "Love Actually (2003)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 8533,
+     "title": "Notebook, The (2004)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 40629,
+     "title": "Pride & Prejudice (2005)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 3668,
+     "title": "Romeo and Juliet (1968)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 2485,
+     "title": "She's All That (1999)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 168,
+     "title": "First Knight (1995)",
+     "genres": "Action|Drama|Romance"
+    },
+    {
+     "movieId": 5620,
+     "title": "Sweet Home Alabama (2002)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 4018,
+     "title": "What Women Want (2000)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 63992,
+     "title": "Twilight (2008)",
+     "genres": "Drama|Fantasy|Romance|Thriller"
+    },
+    {
+     "movieId": 1721,
+     "title": "Titanic (1997)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 39,
+     "title": "Clueless (1995)",
+     "genres": "Comedy|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 597,
+     "title": "Pretty Woman (1990)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 539,
+     "title": "Sleepless in Seattle (1993)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 1307,
+     "title": "When Harry Met Sally... (1989)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 4246,
+     "title": "Bridget Jones's Diary (2001)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 1088,
+     "title": "Dirty Dancing (1987)",
+     "genres": "Drama|Musical|Romance"
+    },
+    {
+     "movieId": 1028,
+     "title": "Mary Poppins (1964)",
+     "genres": "Children|Comedy|Fantasy|Musical"
+    },
+    {
+     "movieId": 587,
+     "title": "Ghost (1990)",
+     "genres": "Comedy|Drama|Fantasy|Romance|Thriller"
+    },
+    {
+     "movieId": 1569,
+     "title": "My Best Friend's Wedding (1997)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 2396,
+     "title": "Shakespeare in Love (1998)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 2144,
+     "title": "Sixteen Candles (1984)",
+     "genres": "Comedy|Romance"
+    }
+   ]
+  },
+  {
+   "userId": 13,
+   "recently_rated": [
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 1619,
+     "title": "Seven Years in Tibet (1997)",
+     "genres": "Adventure|Drama|War"
+    },
+    {
+     "movieId": 3578,
+     "title": "Gladiator (2000)",
+     "genres": "Action|Adventure|Drama"
+    },
+    {
+     "movieId": 3624,
+     "title": "Shanghai Noon (2000)",
+     "genres": "Action|Adventure|Comedy|Western"
+    },
+    {
+     "movieId": 3753,
+     "title": "Patriot, The (2000)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 3793,
+     "title": "X-Men (2000)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 3996,
+     "title": "Crouching Tiger, Hidden Dragon (Wo hu cang long) (2000)",
+     "genres": "Action|Drama|Romance"
+    },
+    {
+     "movieId": 3300,
+     "title": "Pitch Black (2000)",
+     "genres": "Horror|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 3717,
+     "title": "Gone in 60 Seconds (2000)",
+     "genres": "Action|Crime"
+    },
+    {
+     "movieId": 3827,
+     "title": "Space Cowboys (2000)",
+     "genres": "Action|Adventure|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 3977,
+     "title": "Charlie's Angels (2000)",
+     "genres": "Action|Comedy"
+    },
+    {
+     "movieId": 3863,
+     "title": "Cell, The (2000)",
+     "genres": "Drama|Horror|Thriller"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 2762,
+     "title": "Sixth Sense, The (1999)",
+     "genres": "Drama|Horror|Mystery"
+    },
+    {
+     "movieId": 2959,
+     "title": "Fight Club (1999)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 2858,
+     "title": "American Beauty (1999)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 4306,
+     "title": "Shrek (2001)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy|Romance"
+    },
+    {
+     "movieId": 4993,
+     "title": "Lord of the Rings: The Fellowship of the Ring, The (2001)",
+     "genres": "Adventure|Fantasy"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 2628,
+     "title": "Star Wars: Episode I - The Phantom Menace (1999)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 527,
+     "title": "Schindler's List (1993)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 1580,
+     "title": "Men in Black (a.k.a. MIB) (1997)",
+     "genres": "Action|Comedy|Sci-Fi"
+    }
+   ]
+  },
+  {
+   "userId": 14,
+   "recently_rated": [
+    {
+     "movieId": 477,
+     "title": "What's Love Got to Do with It? (1993)",
+     "genres": "Drama|Musical"
+    },
+    {
+     "movieId": 376,
+     "title": "River Wild, The (1994)",
+     "genres": "Action|Thriller"
+    },
+    {
+     "movieId": 4,
+     "title": "Waiting to Exhale (1995)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 491,
+     "title": "Man Without a Face, The (1993)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 351,
+     "title": "Corrina, Corrina (1994)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 383,
+     "title": "Wyatt Earp (1994)",
+     "genres": "Western"
+    },
+    {
+     "movieId": 540,
+     "title": "Sliver (1993)",
+     "genres": "Thriller"
+    },
+    {
+     "movieId": 455,
+     "title": "Free Willy (1993)",
+     "genres": "Adventure|Children|Drama"
+    },
+    {
+     "movieId": 7,
+     "title": "Sabrina (1995)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 524,
+     "title": "Rudy (1993)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 448,
+     "title": "Fearless (1993)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 784,
+     "title": "Cable Guy, The (1996)",
+     "genres": "Comedy|Thriller"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 380,
+     "title": "True Lies (1994)",
+     "genres": "Action|Adventure|Comedy|Romance|Thriller"
+    },
+    {
+     "movieId": 457,
+     "title": "Fugitive, The (1993)",
+     "genres": "Thriller"
+    },
+    {
+     "movieId": 161,
+     "title": "Crimson Tide (1995)",
+     "genres": "Drama|Thriller|War"
+    },
+    {
+     "movieId": 165,
+     "title": "Die Hard: With a Vengeance (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 454,
+     "title": "Firm, The (1993)",
+     "genres": "Drama|Thriller"
+    },
+    {
+     "movieId": 349,
+     "title": "Clear and Present Danger (1994)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 588,
+     "title": "Aladdin (1992)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical"
+    },
+    {
+     "movieId": 364,
+     "title": "Lion King, The (1994)",
+     "genres": "Adventure|Animation|Children|Drama|Musical|IMAX"
+    },
+    {
+     "movieId": 292,
+     "title": "Outbreak (1995)",
+     "genres": "Action|Drama|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 253,
+     "title": "Interview with the Vampire: The Vampire Chronicles (1994)",
+     "genres": "Drama|Horror"
+    }
+   ]
+  },
+  {
+   "userId": 15,
+   "recently_rated": [
+    {
+     "movieId": 5971,
+     "title": "My Neighbor Totoro (Tonari no Totoro) (1988)",
+     "genres": "Animation|Children|Drama|Fantasy"
+    },
+    {
+     "movieId": 588,
+     "title": "Aladdin (1992)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical"
+    },
+    {
+     "movieId": 5618,
+     "title": "Spirited Away (Sen to Chihiro no kamikakushi) (2001)",
+     "genres": "Adventure|Animation|Fantasy"
+    },
+    {
+     "movieId": 2081,
+     "title": "Little Mermaid, The (1989)",
+     "genres": "Animation|Children|Comedy|Musical|Romance"
+    },
+    {
+     "movieId": 158872,
+     "title": "Sausage Party (2016)",
+     "genres": "Animation|Comedy"
+    },
+    {
+     "movieId": 71057,
+     "title": "9 (2009)",
+     "genres": "Adventure|Animation|Sci-Fi"
+    },
+    {
+     "movieId": 152081,
+     "title": "Zootopia (2016)",
+     "genres": "Action|Adventure|Animation|Children|Comedy"
+    },
+    {
+     "movieId": 2085,
+     "title": "101 Dalmatians (One Hundred and One Dalmatians) (1961)",
+     "genres": "Adventure|Animation|Children"
+    },
+    {
+     "movieId": 8360,
+     "title": "Shrek 2 (2004)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical|Romance"
+    },
+    {
+     "movieId": 596,
+     "title": "Pinocchio (1940)",
+     "genres": "Animation|Children|Fantasy|Musical"
+    },
+    {
+     "movieId": 71264,
+     "title": "Cloudy with a Chance of Meatballs (2009)",
+     "genres": "Animation|Children|Fantasy|IMAX"
+    },
+    {
+     "movieId": 63859,
+     "title": "Bolt (2008)",
+     "genres": "Action|Adventure|Animation|Children|Comedy"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 7153,
+     "title": "Lord of the Rings: The Return of the King, The (2003)",
+     "genres": "Action|Adventure|Drama|Fantasy"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    },
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 6539,
+     "title": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+     "genres": "Action|Adventure|Comedy|Fantasy"
+    },
+    {
+     "movieId": 33794,
+     "title": "Batman Begins (2005)",
+     "genres": "Action|Crime|IMAX"
+    },
+    {
+     "movieId": 54286,
+     "title": "Bourne Ultimatum, The (2007)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 68157,
+     "title": "Inglourious Basterds (2009)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 1291,
+     "title": "Indiana Jones and the Last Crusade (1989)",
+     "genres": "Action|Adventure"
+    },
+    {
+     "movieId": 44191,
+     "title": "V for Vendetta (2006)",
+     "genres": "Action|Sci-Fi|Thriller|IMAX"
+    },
+    {
+     "movieId": 5349,
+     "title": "Spider-Man (2002)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    }
+   ]
+  },
+  {
+   "userId": 16,
+   "recently_rated": [
+    {
+     "movieId": 1223,
+     "title": "Grand Day Out with Wallace and Gromit, A (1989)",
+     "genres": "Adventure|Animation|Children|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 293,
+     "title": "Léon: The Professional (a.k.a. The Professional) (Léon) (1994)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 3949,
+     "title": "Requiem for a Dream (2000)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 4011,
+     "title": "Snatch (2000)",
+     "genres": "Comedy|Crime|Thriller"
+    },
+    {
+     "movieId": 3741,
+     "title": "Badlands (1973)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 3683,
+     "title": "Blood Simple (1984)",
+     "genres": "Crime|Drama|Film-Noir"
+    },
+    {
+     "movieId": 1199,
+     "title": "Brazil (1985)",
+     "genres": "Fantasy|Sci-Fi"
+    },
+    {
+     "movieId": 4878,
+     "title": "Donnie Darko (2001)",
+     "genres": "Drama|Mystery|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 91529,
+     "title": "Dark Knight Rises, The (2012)",
+     "genres": "Action|Adventure|Crime|IMAX"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 1704,
+     "title": "Good Will Hunting (1997)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 1222,
+     "title": "Full Metal Jacket (1987)",
+     "genres": "Drama|War"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 1221,
+     "title": "Godfather: Part II, The (1974)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 6016,
+     "title": "City of God (Cidade de Deus) (2002)",
+     "genres": "Action|Adventure|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 1206,
+     "title": "Clockwork Orange, A (1971)",
+     "genres": "Crime|Drama|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 778,
+     "title": "Trainspotting (1996)",
+     "genres": "Comedy|Crime|Drama"
+    },
+    {
+     "movieId": 68157,
+     "title": "Inglourious Basterds (2009)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 1,
+     "title": "Toy Story (1995)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 1258,
+     "title": "Shining, The (1980)",
+     "genres": "Horror"
+    },
+    {
+     "movieId": 3578,
+     "title": "Gladiator (2000)",
+     "genres": "Action|Adventure|Drama"
+    }
+   ]
+  },
+  {
+   "userId": 17,
+   "recently_rated": [
+    {
+     "movieId": 48394,
+     "title": "Pan's Labyrinth (Laberinto del fauno, El) (2006)",
+     "genres": "Drama|Fantasy|Thriller"
+    },
+    {
+     "movieId": 31658,
+     "title": "Howl's Moving Castle (Hauru no ugoku shiro) (2004)",
+     "genres": "Adventure|Animation|Fantasy|Romance"
+    },
+    {
+     "movieId": 6870,
+     "title": "Mystic River (2003)",
+     "genres": "Crime|Drama|Mystery"
+    },
+    {
+     "movieId": 1358,
+     "title": "Sling Blade (1996)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1732,
+     "title": "Big Lebowski, The (1998)",
+     "genres": "Comedy|Crime"
+    },
+    {
+     "movieId": 1466,
+     "title": "Donnie Brasco (1997)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 3147,
+     "title": "Green Mile, The (1999)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 2502,
+     "title": "Office Space (1999)",
+     "genres": "Comedy|Crime"
+    },
+    {
+     "movieId": 68358,
+     "title": "Star Trek (2009)",
+     "genres": "Action|Adventure|Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 5971,
+     "title": "My Neighbor Totoro (Tonari no Totoro) (1988)",
+     "genres": "Animation|Children|Drama|Fantasy"
+    },
+    {
+     "movieId": 111,
+     "title": "Taxi Driver (1976)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 1228,
+     "title": "Raging Bull (1980)",
+     "genres": "Drama"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 608,
+     "title": "Fargo (1996)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 1214,
+     "title": "Alien (1979)",
+     "genres": "Horror|Sci-Fi"
+    },
+    {
+     "movieId": 3578,
+     "title": "Gladiator (2000)",
+     "genres": "Action|Adventure|Drama"
+    },
+    {
+     "movieId": 1200,
+     "title": "Aliens (1986)",
+     "genres": "Action|Adventure|Horror|Sci-Fi"
+    },
+    {
+     "movieId": 1136,
+     "title": "Monty Python and the Holy Grail (1975)",
+     "genres": "Adventure|Comedy|Fantasy"
+    },
+    {
+     "movieId": 7361,
+     "title": "Eternal Sunshine of the Spotless Mind (2004)",
+     "genres": "Drama|Romance|Sci-Fi"
+    },
+    {
+     "movieId": 778,
+     "title": "Trainspotting (1996)",
+     "genres": "Comedy|Crime|Drama"
+    },
+    {
+     "movieId": 912,
+     "title": "Casablanca (1942)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 1208,
+     "title": "Apocalypse Now (1979)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 4973,
+     "title": "Amelie (Fabuleux destin d'Amélie Poulain, Le) (2001)",
+     "genres": "Comedy|Romance"
+    }
+   ]
+  },
+  {
+   "userId": 18,
+   "recently_rated": [
+    {
+     "movieId": 913,
+     "title": "Maltese Falcon, The (1941)",
+     "genres": "Film-Noir|Mystery"
+    },
+    {
+     "movieId": 1193,
+     "title": "One Flew Over the Cuckoo's Nest (1975)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 98585,
+     "title": "Hitchcock (2012)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 96432,
+     "title": "Lawless (2012)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 53129,
+     "title": "Mr. Brooks (2007)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 51357,
+     "title": "Citizen X (1995)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 27878,
+     "title": "Born into Brothels (2004)",
+     "genres": "Documentary"
+    },
+    {
+     "movieId": 185135,
+     "title": "Sherlock - A Study in Pink (2010)",
+     "genres": "Crime"
+    },
+    {
+     "movieId": 177593,
+     "title": "Three Billboards Outside Ebbing, Missouri (2017)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 6787,
+     "title": "All the President's Men (1976)",
+     "genres": "Drama|Thriller"
+    },
+    {
+     "movieId": 180095,
+     "title": "Wonder (2017)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 166015,
+     "title": "The African Doctor (2016)",
+     "genres": "Comedy|Drama"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 60069,
+     "title": "WALL·E (2008)",
+     "genres": "Adventure|Animation|Children|Romance|Sci-Fi"
+    },
+    {
+     "movieId": 4878,
+     "title": "Donnie Darko (2001)",
+     "genres": "Drama|Mystery|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 49272,
+     "title": "Casino Royale (2006)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 56174,
+     "title": "I Am Legend (2007)",
+     "genres": "Action|Horror|Sci-Fi|Thriller|IMAX"
+    },
+    {
+     "movieId": 33493,
+     "title": "Star Wars: Episode III - Revenge of the Sith (2005)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 51255,
+     "title": "Hot Fuzz (2007)",
+     "genres": "Action|Comedy|Crime|Mystery"
+    },
+    {
+     "movieId": 55820,
+     "title": "No Country for Old Men (2007)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 2858,
+     "title": "American Beauty (1999)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 96079,
+     "title": "Skyfall (2012)",
+     "genres": "Action|Adventure|Thriller|IMAX"
+    },
+    {
+     "movieId": 122882,
+     "title": "Mad Max: Fury Road (2015)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    }
+   ]
+  },
+  {
+   "userId": 19,
+   "recently_rated": [
+    {
+     "movieId": 427,
+     "title": "Boxing Helena (1993)",
+     "genres": "Drama|Mystery|Romance|Thriller"
+    },
+    {
+     "movieId": 1427,
+     "title": "Turbulence (1997)",
+     "genres": "Action|Thriller"
+    },
+    {
+     "movieId": 913,
+     "title": "Maltese Falcon, The (1941)",
+     "genres": "Film-Noir|Mystery"
+    },
+    {
+     "movieId": 3683,
+     "title": "Blood Simple (1984)",
+     "genres": "Crime|Drama|Film-Noir"
+    },
+    {
+     "movieId": 1179,
+     "title": "Grifters, The (1990)",
+     "genres": "Crime|Drama|Film-Noir"
+    },
+    {
+     "movieId": 904,
+     "title": "Rear Window (1954)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 924,
+     "title": "2001: A Space Odyssey (1968)",
+     "genres": "Adventure|Drama|Sci-Fi"
+    },
+    {
+     "movieId": 2467,
+     "title": "Name of the Rose, The (Name der Rose, Der) (1986)",
+     "genres": "Crime|Drama|Mystery|Thriller"
+    },
+    {
+     "movieId": 350,
+     "title": "Client, The (1994)",
+     "genres": "Drama|Mystery|Thriller"
+    },
+    {
+     "movieId": 1892,
+     "title": "Perfect Murder, A (1998)",
+     "genres": "Thriller"
+    },
+    {
+     "movieId": 2184,
+     "title": "Trouble with Harry, The (1955)",
+     "genres": "Comedy|Mystery"
+    },
+    {
+     "movieId": 2267,
+     "title": "Mortal Thoughts (1991)",
+     "genres": "Mystery|Thriller"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 2161,
+     "title": "NeverEnding Story, The (1984)",
+     "genres": "Adventure|Children|Fantasy"
+    },
+    {
+     "movieId": 2124,
+     "title": "Addams Family, The (1991)",
+     "genres": "Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 317,
+     "title": "Santa Clause, The (1994)",
+     "genres": "Comedy|Drama|Fantasy"
+    },
+    {
+     "movieId": 2616,
+     "title": "Dick Tracy (1990)",
+     "genres": "Action|Crime"
+    },
+    {
+     "movieId": 2986,
+     "title": "RoboCop 2 (1990)",
+     "genres": "Action|Crime|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 1883,
+     "title": "Bulworth (1998)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 780,
+     "title": "Independence Day (a.k.a. ID4) (1996)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 39,
+     "title": "Clueless (1995)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 919,
+     "title": "Wizard of Oz, The (1939)",
+     "genres": "Adventure|Children|Fantasy|Musical"
+    }
+   ]
+  },
+  {
+   "userId": 20,
+   "recently_rated": [
+    {
+     "movieId": 2941,
+     "title": "South Pacific (1958)",
+     "genres": "Musical|Romance|War"
+    },
+    {
+     "movieId": 5693,
+     "title": "Saturday Night Fever (1977)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 2746,
+     "title": "Little Shop of Horrors (1986)",
+     "genres": "Comedy|Horror|Musical"
+    },
+    {
+     "movieId": 2300,
+     "title": "Producers, The (1968)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 1380,
+     "title": "Grease (1978)",
+     "genres": "Comedy|Musical|Romance"
+    },
+    {
+     "movieId": 4039,
+     "title": "Annie (1982)",
+     "genres": "Children|Musical"
+    },
+    {
+     "movieId": 1489,
+     "title": "Cats Don't Dance (1997)",
+     "genres": "Animation|Children|Musical"
+    },
+    {
+     "movieId": 2657,
+     "title": "Rocky Horror Picture Show, The (1975)",
+     "genres": "Comedy|Horror|Musical|Sci-Fi"
+    },
+    {
+     "movieId": 6358,
+     "title": "Kiss Me Kate (1953)",
+     "genres": "Comedy|Musical|Romance"
+    },
+    {
+     "movieId": 1088,
+     "title": "Dirty Dancing (1987)",
+     "genres": "Drama|Musical|Romance"
+    },
+    {
+     "movieId": 2092,
+     "title": "Return of Jafar, The (1994)",
+     "genres": "Adventure|Animation|Children|Fantasy|Musical|Romance"
+    },
+    {
+     "movieId": 2135,
+     "title": "Doctor Dolittle (1967)",
+     "genres": "Adventure|Children|Musical"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 8360,
+     "title": "Shrek 2 (2004)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical|Romance"
+    },
+    {
+     "movieId": 3175,
+     "title": "Galaxy Quest (1999)",
+     "genres": "Adventure|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 6377,
+     "title": "Finding Nemo (2003)",
+     "genres": "Adventure|Animation|Children|Comedy"
+    },
+    {
+     "movieId": 4963,
+     "title": "Ocean's Eleven (2001)",
+     "genres": "Crime|Thriller"
+    },
+    {
+     "movieId": 2174,
+     "title": "Beetlejuice (1988)",
+     "genres": "Comedy|Fantasy"
+    },
+    {
+     "movieId": 8368,
+     "title": "Harry Potter and the Prisoner of Azkaban (2004)",
+     "genres": "Adventure|Fantasy|IMAX"
+    },
+    {
+     "movieId": 1682,
+     "title": "Truman Show, The (1998)",
+     "genres": "Comedy|Drama|Sci-Fi"
+    },
+    {
+     "movieId": 4018,
+     "title": "What Women Want (2000)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 1,
+     "title": "Toy Story (1995)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 3717,
+     "title": "Gone in 60 Seconds (2000)",
+     "genres": "Action|Crime"
+    }
+   ]
+  },
+  {
+   "userId": 21,
+   "recently_rated": [
+    {
+     "movieId": 2953,
+     "title": "Home Alone 2: Lost in New York (1992)",
+     "genres": "Children|Comedy"
+    },
+    {
+     "movieId": 2052,
+     "title": "Hocus Pocus (1993)",
+     "genres": "Children|Comedy|Fantasy|Horror"
+    },
+    {
+     "movieId": 138036,
+     "title": "The Man from U.N.C.L.E. (2015)",
+     "genres": "Action|Adventure|Comedy"
+    },
+    {
+     "movieId": 47997,
+     "title": "Idiocracy (2006)",
+     "genres": "Adventure|Comedy|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 2717,
+     "title": "Ghostbusters II (1989)",
+     "genres": "Comedy|Fantasy|Sci-Fi"
+    },
+    {
+     "movieId": 96588,
+     "title": "Pitch Perfect (2012)",
+     "genres": "Comedy|Musical"
+    },
+    {
+     "movieId": 2174,
+     "title": "Beetlejuice (1988)",
+     "genres": "Comedy|Fantasy"
+    },
+    {
+     "movieId": 32296,
+     "title": "Miss Congeniality 2: Armed and Fabulous (2005)",
+     "genres": "Adventure|Comedy|Crime"
+    },
+    {
+     "movieId": 30793,
+     "title": "Charlie and the Chocolate Factory (2005)",
+     "genres": "Adventure|Children|Comedy|Fantasy|IMAX"
+    },
+    {
+     "movieId": 6155,
+     "title": "How to Lose a Guy in 10 Days (2003)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 60397,
+     "title": "Mamma Mia! (2008)",
+     "genres": "Comedy|Musical|Romance"
+    },
+    {
+     "movieId": 164909,
+     "title": "La La Land (2016)",
+     "genres": "Comedy|Drama|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 60069,
+     "title": "WALL·E (2008)",
+     "genres": "Adventure|Animation|Children|Romance|Sci-Fi"
+    },
+    {
+     "movieId": 6377,
+     "title": "Finding Nemo (2003)",
+     "genres": "Adventure|Animation|Children|Comedy"
+    },
+    {
+     "movieId": 52722,
+     "title": "Spider-Man 3 (2007)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller|IMAX"
+    },
+    {
+     "movieId": 79091,
+     "title": "Despicable Me (2010)",
+     "genres": "Animation|Children|Comedy|Crime"
+    },
+    {
+     "movieId": 45722,
+     "title": "Pirates of the Caribbean: Dead Man's Chest (2006)",
+     "genres": "Action|Adventure|Fantasy"
+    },
+    {
+     "movieId": 98809,
+     "title": "Hobbit: An Unexpected Journey, The (2012)",
+     "genres": "Adventure|Fantasy|IMAX"
+    },
+    {
+     "movieId": 86332,
+     "title": "Thor (2011)",
+     "genres": "Action|Adventure|Drama|Fantasy|IMAX"
+    },
+    {
+     "movieId": 68358,
+     "title": "Star Trek (2009)",
+     "genres": "Action|Adventure|Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 56174,
+     "title": "I Am Legend (2007)",
+     "genres": "Action|Horror|Sci-Fi|Thriller|IMAX"
+    },
+    {
+     "movieId": 91542,
+     "title": "Sherlock Holmes: A Game of Shadows (2011)",
+     "genres": "Action|Adventure|Comedy|Crime|Mystery|Thriller"
+    }
+   ]
+  },
+  {
+   "userId": 22,
+   "recently_rated": [
+    {
+     "movieId": 4886,
+     "title": "Monsters, Inc. (2001)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 5418,
+     "title": "Bourne Identity, The (2002)",
+     "genres": "Action|Mystery|Thriller"
+    },
+    {
+     "movieId": 8784,
+     "title": "Garden State (2004)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 3578,
+     "title": "Gladiator (2000)",
+     "genres": "Action|Adventure|Drama"
+    },
+    {
+     "movieId": 36529,
+     "title": "Lord of War (2005)",
+     "genres": "Action|Crime|Drama|Thriller|War"
+    },
+    {
+     "movieId": 44191,
+     "title": "V for Vendetta (2006)",
+     "genres": "Action|Sci-Fi|Thriller|IMAX"
+    },
+    {
+     "movieId": 69122,
+     "title": "Hangover, The (2009)",
+     "genres": "Comedy|Crime"
+    },
+    {
+     "movieId": 6539,
+     "title": "Pirates of the Caribbean: The Curse of the Black Pearl (2003)",
+     "genres": "Action|Adventure|Comedy|Fantasy"
+    },
+    {
+     "movieId": 4903,
+     "title": "In the Bedroom (2001)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 5464,
+     "title": "Road to Perdition (2002)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 4306,
+     "title": "Shrek (2001)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy|Romance"
+    },
+    {
+     "movieId": 54503,
+     "title": "Superbad (2007)",
+     "genres": "Comedy"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 5952,
+     "title": "Lord of the Rings: The Two Towers, The (2002)",
+     "genres": "Adventure|Fantasy"
+    },
+    {
+     "movieId": 79132,
+     "title": "Inception (2010)",
+     "genres": "Action|Crime|Drama|Mystery|Sci-Fi|Thriller|IMAX"
+    },
+    {
+     "movieId": 2571,
+     "title": "Matrix, The (1999)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 4973,
+     "title": "Amelie (Fabuleux destin d'Amélie Poulain, Le) (2001)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 2329,
+     "title": "American History X (1998)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 5989,
+     "title": "Catch Me If You Can (2002)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 4963,
+     "title": "Ocean's Eleven (2001)",
+     "genres": "Crime|Thriller"
+    },
+    {
+     "movieId": 32587,
+     "title": "Sin City (2005)",
+     "genres": "Action|Crime|Film-Noir|Mystery|Thriller"
+    },
+    {
+     "movieId": 8874,
+     "title": "Shaun of the Dead (2004)",
+     "genres": "Comedy|Horror"
+    }
+   ]
+  },
+  {
+   "userId": 23,
+   "recently_rated": [
+    {
+     "movieId": 3462,
+     "title": "Modern Times (1936)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 7932,
+     "title": "Dark Days (2000)",
+     "genres": "Documentary"
+    },
+    {
+     "movieId": 1136,
+     "title": "Monty Python and the Holy Grail (1975)",
+     "genres": "Adventure|Comedy|Fantasy"
+    },
+    {
+     "movieId": 7069,
+     "title": "Macbeth (a.k.a. Tragedy of Macbeth, The) (1971)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 6234,
+     "title": "Equus (1977)",
+     "genres": "Drama|Mystery"
+    },
+    {
+     "movieId": 454,
+     "title": "Firm, The (1993)",
+     "genres": "Drama|Thriller"
+    },
+    {
+     "movieId": 1425,
+     "title": "Fierce Creatures (1997)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 300,
+     "title": "Quiz Show (1994)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1036,
+     "title": "Die Hard (1988)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 2194,
+     "title": "Untouchables, The (1987)",
+     "genres": "Action|Crime|Drama"
+    },
+    {
+     "movieId": 6,
+     "title": "Heat (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 2726,
+     "title": "Killing, The (1956)",
+     "genres": "Crime|Film-Noir"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 111,
+     "title": "Taxi Driver (1976)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    },
+    {
+     "movieId": 2858,
+     "title": "American Beauty (1999)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 6016,
+     "title": "City of God (Cidade de Deus) (2002)",
+     "genres": "Action|Adventure|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 1219,
+     "title": "Psycho (1960)",
+     "genres": "Crime|Horror"
+    },
+    {
+     "movieId": 4878,
+     "title": "Donnie Darko (2001)",
+     "genres": "Drama|Mystery|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 1201,
+     "title": "Good, the Bad and the Ugly, The (Buono, il brutto, il cattivo, Il) (1966)",
+     "genres": "Action|Adventure|Western"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 2997,
+     "title": "Being John Malkovich (1999)",
+     "genres": "Comedy|Drama|Fantasy"
+    }
+   ]
+  },
+  {
+   "userId": 24,
+   "recently_rated": [
+    {
+     "movieId": 608,
+     "title": "Fargo (1996)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 139385,
+     "title": "The Revenant (2015)",
+     "genres": "Adventure|Drama"
+    },
+    {
+     "movieId": 2686,
+     "title": "Red Violin, The (Violon rouge, Le) (1998)",
+     "genres": "Drama|Mystery"
+    },
+    {
+     "movieId": 2134,
+     "title": "Weird Science (1985)",
+     "genres": "Comedy|Fantasy|Sci-Fi"
+    },
+    {
+     "movieId": 72011,
+     "title": "Up in the Air (2009)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 4489,
+     "title": "Coming to America (1988)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 1297,
+     "title": "Real Genius (1985)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 86882,
+     "title": "Midnight in Paris (2011)",
+     "genres": "Comedy|Fantasy|Romance"
+    },
+    {
+     "movieId": 45672,
+     "title": "Click (2006)",
+     "genres": "Adventure|Comedy|Drama|Fantasy|Romance"
+    },
+    {
+     "movieId": 5791,
+     "title": "Frida (2002)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 5943,
+     "title": "Maid in Manhattan (2002)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 132660,
+     "title": "Man Up (2015)",
+     "genres": "Comedy|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 2959,
+     "title": "Fight Club (1999)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 260,
+     "title": "Star Wars: Episode IV - A New Hope (1977)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 1196,
+     "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 7153,
+     "title": "Lord of the Rings: The Return of the King, The (2003)",
+     "genres": "Action|Adventure|Drama|Fantasy"
+    },
+    {
+     "movieId": 1210,
+     "title": "Star Wars: Episode VI - Return of the Jedi (1983)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 2858,
+     "title": "American Beauty (1999)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 4993,
+     "title": "Lord of the Rings: The Fellowship of the Ring, The (2001)",
+     "genres": "Adventure|Fantasy"
+    },
+    {
+     "movieId": 589,
+     "title": "Terminator 2: Judgment Day (1991)",
+     "genres": "Action|Sci-Fi"
+    },
+    {
+     "movieId": 5952,
+     "title": "Lord of the Rings: The Two Towers, The (2002)",
+     "genres": "Adventure|Fantasy"
+    }
+   ]
+  },
+  {
+   "userId": 25,
+   "recently_rated": [
+    {
+     "movieId": 3578,
+     "title": "Gladiator (2000)",
+     "genres": "Action|Adventure|Drama"
+    },
+    {
+     "movieId": 91529,
+     "title": "Dark Knight Rises, The (2012)",
+     "genres": "Action|Adventure|Crime|IMAX"
+    },
+    {
+     "movieId": 122916,
+     "title": "Thor: Ragnarok (2017)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 116797,
+     "title": "The Imitation Game (2014)",
+     "genres": "Drama|Thriller|War"
+    },
+    {
+     "movieId": 68157,
+     "title": "Inglourious Basterds (2009)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 59315,
+     "title": "Iron Man (2008)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 60069,
+     "title": "WALL·E (2008)",
+     "genres": "Adventure|Animation|Children|Romance|Sci-Fi"
+    },
+    {
+     "movieId": 58559,
+     "title": "Dark Knight, The (2008)",
+     "genres": "Action|Crime|Drama|IMAX"
+    },
+    {
+     "movieId": 74458,
+     "title": "Shutter Island (2010)",
+     "genres": "Drama|Mystery|Thriller"
+    },
+    {
+     "movieId": 177593,
+     "title": "Three Billboards Outside Ebbing, Missouri (2017)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 187593,
+     "title": "Deadpool 2 (2018)",
+     "genres": "Action|Comedy|Sci-Fi"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 2959,
+     "title": "Fight Club (1999)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 1196,
+     "title": "Star Wars: Episode V - The Empire Strikes Back (1980)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    },
+    {
+     "movieId": 858,
+     "title": "Godfather, The (1972)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 4226,
+     "title": "Memento (2000)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 1210,
+     "title": "Star Wars: Episode VI - Return of the Jedi (1983)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 2762,
+     "title": "Sixth Sense, The (1999)",
+     "genres": "Drama|Horror|Mystery"
+    }
+   ]
+  },
+  {
+   "userId": 26,
+   "recently_rated": [
+    {
+     "movieId": 457,
+     "title": "Fugitive, The (1993)",
+     "genres": "Thriller"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    },
+    {
+     "movieId": 10,
+     "title": "GoldenEye (1995)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 185,
+     "title": "Net, The (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 208,
+     "title": "Waterworld (1995)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 288,
+     "title": "Natural Born Killers (1994)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 300,
+     "title": "Quiz Show (1994)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 34,
+     "title": "Babe (1995)",
+     "genres": "Children|Drama"
+    },
+    {
+     "movieId": 225,
+     "title": "Disclosure (1994)",
+     "genres": "Drama|Thriller"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 454,
+     "title": "Firm, The (1993)",
+     "genres": "Drama|Thriller"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 590,
+     "title": "Dances with Wolves (1990)",
+     "genres": "Adventure|Drama|Western"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 161,
+     "title": "Crimson Tide (1995)",
+     "genres": "Drama|Thriller|War"
+    },
+    {
+     "movieId": 589,
+     "title": "Terminator 2: Judgment Day (1991)",
+     "genres": "Action|Sci-Fi"
+    },
+    {
+     "movieId": 588,
+     "title": "Aladdin (1992)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical"
+    },
+    {
+     "movieId": 377,
+     "title": "Speed (1994)",
+     "genres": "Action|Romance|Thriller"
+    },
+    {
+     "movieId": 316,
+     "title": "Stargate (1994)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 364,
+     "title": "Lion King, The (1994)",
+     "genres": "Adventure|Animation|Children|Drama|Musical|IMAX"
+    }
+   ]
+  },
+  {
+   "userId": 27,
+   "recently_rated": [
+    {
+     "movieId": 2094,
+     "title": "Rocketeer, The (1991)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 3697,
+     "title": "Predator 2 (1990)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 2151,
+     "title": "Gods Must Be Crazy II, The (1989)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 2150,
+     "title": "Gods Must Be Crazy, The (1980)",
+     "genres": "Adventure|Comedy"
+    },
+    {
+     "movieId": 913,
+     "title": "Maltese Falcon, The (1941)",
+     "genres": "Film-Noir|Mystery"
+    },
+    {
+     "movieId": 2311,
+     "title": "2010: The Year We Make Contact (1984)",
+     "genres": "Sci-Fi"
+    },
+    {
+     "movieId": 1270,
+     "title": "Back to the Future (1985)",
+     "genres": "Adventure|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 2407,
+     "title": "Cocoon (1985)",
+     "genres": "Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 3033,
+     "title": "Spaceballs (1987)",
+     "genres": "Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 2532,
+     "title": "Conquest of the Planet of the Apes (1972)",
+     "genres": "Action|Sci-Fi"
+    },
+    {
+     "movieId": 2530,
+     "title": "Beneath the Planet of the Apes (1970)",
+     "genres": "Action|Sci-Fi"
+    },
+    {
+     "movieId": 2628,
+     "title": "Star Wars: Episode I - The Phantom Menace (1999)",
+     "genres": "Action|Adventure|Sci-Fi"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 1291,
+     "title": "Indiana Jones and the Last Crusade (1989)",
+     "genres": "Action|Adventure"
+    },
+    {
+     "movieId": 1136,
+     "title": "Monty Python and the Holy Grail (1975)",
+     "genres": "Adventure|Comedy|Fantasy"
+    },
+    {
+     "movieId": 1265,
+     "title": "Groundhog Day (1993)",
+     "genres": "Comedy|Fantasy|Romance"
+    },
+    {
+     "movieId": 733,
+     "title": "Rock, The (1996)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 589,
+     "title": "Terminator 2: Judgment Day (1991)",
+     "genres": "Action|Sci-Fi"
+    },
+    {
+     "movieId": 588,
+     "title": "Aladdin (1992)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical"
+    },
+    {
+     "movieId": 1374,
+     "title": "Star Trek II: The Wrath of Khan (1982)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 1240,
+     "title": "Terminator, The (1984)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 2716,
+     "title": "Ghostbusters (a.k.a. Ghost Busters) (1984)",
+     "genres": "Action|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 1214,
+     "title": "Alien (1979)",
+     "genres": "Horror|Sci-Fi"
+    }
+   ]
+  },
+  {
+   "userId": 28,
+   "recently_rated": [
+    {
+     "movieId": 316,
+     "title": "Stargate (1994)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 68791,
+     "title": "Terminator Salvation (2009)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 72378,
+     "title": "2012 (2009)",
+     "genres": "Action|Drama|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 37386,
+     "title": "Aeon Flux (2005)",
+     "genres": "Action|Sci-Fi"
+    },
+    {
+     "movieId": 3156,
+     "title": "Bicentennial Man (1999)",
+     "genres": "Drama|Romance|Sci-Fi"
+    },
+    {
+     "movieId": 1590,
+     "title": "Event Horizon (1997)",
+     "genres": "Horror|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 4343,
+     "title": "Evolution (2001)",
+     "genres": "Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 4446,
+     "title": "Final Fantasy: The Spirits Within (2001)",
+     "genres": "Adventure|Animation|Fantasy|Sci-Fi"
+    },
+    {
+     "movieId": 70336,
+     "title": "G.I. Joe: The Rise of Cobra (2009)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 172,
+     "title": "Johnny Mnemonic (1995)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 43928,
+     "title": "Ultraviolet (2006)",
+     "genres": "Action|Fantasy|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 69849,
+     "title": "Roots (1977)",
+     "genres": "Drama|War"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 648,
+     "title": "Mission: Impossible (1996)",
+     "genres": "Action|Adventure|Mystery|Thriller"
+    },
+    {
+     "movieId": 25,
+     "title": "Leaving Las Vegas (1995)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 1246,
+     "title": "Dead Poets Society (1989)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 4148,
+     "title": "Hannibal (2001)",
+     "genres": "Horror|Thriller"
+    },
+    {
+     "movieId": 4963,
+     "title": "Ocean's Eleven (2001)",
+     "genres": "Crime|Thriller"
+    },
+    {
+     "movieId": 48394,
+     "title": "Pan's Labyrinth (Laberinto del fauno, El) (2006)",
+     "genres": "Drama|Fantasy|Thriller"
+    },
+    {
+     "movieId": 4262,
+     "title": "Scarface (1983)",
+     "genres": "Action|Crime|Drama"
+    },
+    {
+     "movieId": 1090,
+     "title": "Platoon (1986)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 163,
+     "title": "Desperado (1995)",
+     "genres": "Action|Romance|Western"
+    },
+    {
+     "movieId": 288,
+     "title": "Natural Born Killers (1994)",
+     "genres": "Action|Crime|Thriller"
+    }
+   ]
+  },
+  {
+   "userId": 29,
+   "recently_rated": [
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 165,
+     "title": "Die Hard: With a Vengeance (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 316,
+     "title": "Stargate (1994)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 3578,
+     "title": "Gladiator (2000)",
+     "genres": "Action|Adventure|Drama"
+    },
+    {
+     "movieId": 111759,
+     "title": "Edge of Tomorrow (2014)",
+     "genres": "Action|Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 111362,
+     "title": "X-Men: Days of Future Past (2014)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 5010,
+     "title": "Black Hawk Down (2001)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 5464,
+     "title": "Road to Perdition (2002)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 6502,
+     "title": "28 Days Later (2002)",
+     "genres": "Action|Horror|Sci-Fi"
+    },
+    {
+     "movieId": 1408,
+     "title": "Last of the Mohicans, The (1992)",
+     "genres": "Action|Romance|War|Western"
+    },
+    {
+     "movieId": 104841,
+     "title": "Gravity (2013)",
+     "genres": "Action|Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 4223,
+     "title": "Enemy at the Gates (2001)",
+     "genres": "Drama|War"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    },
+    {
+     "movieId": 608,
+     "title": "Fargo (1996)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 527,
+     "title": "Schindler's List (1993)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 1221,
+     "title": "Godfather: Part II, The (1974)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 1193,
+     "title": "One Flew Over the Cuckoo's Nest (1975)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 2571,
+     "title": "Matrix, The (1999)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 260,
+     "title": "Star Wars: Episode IV - A New Hope (1977)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 111,
+     "title": "Taxi Driver (1976)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 1089,
+     "title": "Reservoir Dogs (1992)",
+     "genres": "Crime|Mystery|Thriller"
+    },
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)",
+     "genres": "Mystery|Thriller"
+    }
+   ]
+  },
+  {
+   "userId": 30,
+   "recently_rated": [
+    {
+     "movieId": 33794,
+     "title": "Batman Begins (2005)",
+     "genres": "Action|Crime|IMAX"
+    },
+    {
+     "movieId": 122904,
+     "title": "Deadpool (2016)",
+     "genres": "Action|Adventure|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 68358,
+     "title": "Star Trek (2009)",
+     "genres": "Action|Adventure|Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 109487,
+     "title": "Interstellar (2014)",
+     "genres": "Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 59315,
+     "title": "Iron Man (2008)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 111759,
+     "title": "Edge of Tomorrow (2014)",
+     "genres": "Action|Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 1240,
+     "title": "Terminator, The (1984)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 68954,
+     "title": "Up (2009)",
+     "genres": "Adventure|Animation|Children|Drama"
+    },
+    {
+     "movieId": 91529,
+     "title": "Dark Knight Rises, The (2012)",
+     "genres": "Action|Adventure|Crime|IMAX"
+    },
+    {
+     "movieId": 60069,
+     "title": "WALL·E (2008)",
+     "genres": "Adventure|Animation|Children|Romance|Sci-Fi"
+    },
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 115617,
+     "title": "Big Hero 6 (2014)",
+     "genres": "Action|Animation|Comedy"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 2959,
+     "title": "Fight Club (1999)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 1,
+     "title": "Toy Story (1995)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 1270,
+     "title": "Back to the Future (1985)",
+     "genres": "Adventure|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 89745,
+     "title": "Avengers, The (2012)",
+     "genres": "Action|Adventure|Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    },
+    {
+     "movieId": 72998,
+     "title": "Avatar (2009)",
+     "genres": "Action|Adventure|Sci-Fi|IMAX"
+    },
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 3578,
+     "title": "Gladiator (2000)",
+     "genres": "Action|Adventure|Drama"
+    },
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)",
+     "genres": "Action|Drama|War"
+    }
+   ]
+  },
+  {
+   "userId": 31,
+   "recently_rated": [
+    {
+     "movieId": 1265,
+     "title": "Groundhog Day (1993)",
+     "genres": "Comedy|Fantasy|Romance"
+    },
+    {
+     "movieId": 1036,
+     "title": "Die Hard (1988)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 1231,
+     "title": "Right Stuff, The (1983)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1246,
+     "title": "Dead Poets Society (1989)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1270,
+     "title": "Back to the Future (1985)",
+     "genres": "Adventure|Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 5060,
+     "title": "M*A*S*H (a.k.a. MASH) (1970)",
+     "genres": "Comedy|Drama|War"
+    },
+    {
+     "movieId": 1282,
+     "title": "Fantasia (1940)",
+     "genres": "Animation|Children|Fantasy|Musical"
+    },
+    {
+     "movieId": 1302,
+     "title": "Field of Dreams (1989)",
+     "genres": "Children|Drama|Fantasy"
+    },
+    {
+     "movieId": 1405,
+     "title": "Beavis and Butt-Head Do America (1996)",
+     "genres": "Adventure|Animation|Comedy|Crime"
+    },
+    {
+     "movieId": 1393,
+     "title": "Jerry Maguire (1996)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 605,
+     "title": "One Fine Day (1996)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 612,
+     "title": "Pallbearer, The (1996)",
+     "genres": "Comedy"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 260,
+     "title": "Star Wars: Episode IV - A New Hope (1977)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 1210,
+     "title": "Star Wars: Episode VI - Return of the Jedi (1983)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 32,
+     "title": "Twelve Monkeys (a.k.a. 12 Monkeys) (1995)",
+     "genres": "Mystery|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 95,
+     "title": "Broken Arrow (1996)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 608,
+     "title": "Fargo (1996)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 786,
+     "title": "Eraser (1996)",
+     "genres": "Action|Drama|Thriller"
+    },
+    {
+     "movieId": 1291,
+     "title": "Indiana Jones and the Last Crusade (1989)",
+     "genres": "Action|Adventure"
+    },
+    {
+     "movieId": 6,
+     "title": "Heat (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 36,
+     "title": "Dead Man Walking (1995)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 802,
+     "title": "Phenomenon (1996)",
+     "genres": "Drama|Romance"
+    }
+   ]
+  },
+  {
+   "userId": 32,
+   "recently_rated": [
+    {
+     "movieId": 353,
+     "title": "Crow, The (1994)",
+     "genres": "Action|Crime|Fantasy|Thriller"
+    },
+    {
+     "movieId": 361,
+     "title": "It Could Happen to You (1994)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 440,
+     "title": "Dave (1993)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 1086,
+     "title": "Dial M for Murder (1954)",
+     "genres": "Crime|Mystery|Thriller"
+    },
+    {
+     "movieId": 1198,
+     "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)",
+     "genres": "Action|Adventure"
+    },
+    {
+     "movieId": 246,
+     "title": "Hoop Dreams (1994)",
+     "genres": "Documentary"
+    },
+    {
+     "movieId": 282,
+     "title": "Nell (1994)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 553,
+     "title": "Tombstone (1993)",
+     "genres": "Action|Drama|Western"
+    },
+    {
+     "movieId": 1036,
+     "title": "Die Hard (1988)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 1084,
+     "title": "Bonnie and Clyde (1967)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 1224,
+     "title": "Henry V (1989)",
+     "genres": "Action|Drama|Romance|War"
+    },
+    {
+     "movieId": 224,
+     "title": "Don Juan DeMarco (1995)",
+     "genres": "Comedy|Drama|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 17,
+     "title": "Sense and Sensibility (1995)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 1210,
+     "title": "Star Wars: Episode VI - Return of the Jedi (1983)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 112,
+     "title": "Rumble in the Bronx (Hont faan kui) (1995)",
+     "genres": "Action|Adventure|Comedy|Crime"
+    },
+    {
+     "movieId": 5,
+     "title": "Father of the Bride Part II (1995)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 494,
+     "title": "Executive Decision (1996)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 805,
+     "title": "Time to Kill, A (1996)",
+     "genres": "Drama|Thriller"
+    },
+    {
+     "movieId": 637,
+     "title": "Sgt. Bilko (1996)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 104,
+     "title": "Happy Gilmore (1996)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 14,
+     "title": "Nixon (1995)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 762,
+     "title": "Striptease (1996)",
+     "genres": "Comedy|Crime"
+    }
+   ]
+  },
+  {
+   "userId": 33,
+   "recently_rated": [
+    {
+     "movieId": 2355,
+     "title": "Bug's Life, A (1998)",
+     "genres": "Adventure|Animation|Children|Comedy"
+    },
+    {
+     "movieId": 2539,
+     "title": "Analyze This (1999)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 2690,
+     "title": "Ideal Husband, An (1999)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 1500,
+     "title": "Grosse Pointe Blank (1997)",
+     "genres": "Comedy|Crime|Romance"
+    },
+    {
+     "movieId": 1614,
+     "title": "In & Out (1997)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 1777,
+     "title": "Wedding Singer, The (1998)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 339,
+     "title": "While You Were Sleeping (1995)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 2485,
+     "title": "She's All That (1999)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 914,
+     "title": "My Fair Lady (1964)",
+     "genres": "Comedy|Drama|Musical|Romance"
+    },
+    {
+     "movieId": 919,
+     "title": "Wizard of Oz, The (1939)",
+     "genres": "Adventure|Children|Fantasy|Musical"
+    },
+    {
+     "movieId": 2080,
+     "title": "Lady and the Tramp (1955)",
+     "genres": "Animation|Children|Comedy|Romance"
+    },
+    {
+     "movieId": 2087,
+     "title": "Peter Pan (1953)",
+     "genres": "Animation|Children|Fantasy|Musical"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 260,
+     "title": "Star Wars: Episode IV - A New Hope (1977)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 357,
+     "title": "Four Weddings and a Funeral (1994)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 858,
+     "title": "Godfather, The (1972)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 2858,
+     "title": "American Beauty (1999)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 597,
+     "title": "Pretty Woman (1990)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 590,
+     "title": "Dances with Wolves (1990)",
+     "genres": "Adventure|Drama|Western"
+    },
+    {
+     "movieId": 2959,
+     "title": "Fight Club (1999)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 377,
+     "title": "Speed (1994)",
+     "genres": "Action|Romance|Thriller"
+    },
+    {
+     "movieId": 539,
+     "title": "Sleepless in Seattle (1993)",
+     "genres": "Comedy|Drama|Romance"
+    }
+   ]
+  },
+  {
+   "userId": 34,
+   "recently_rated": [
+    {
+     "movieId": 44974,
+     "title": "Hard Candy (2005)",
+     "genres": "Drama|Thriller"
+    },
+    {
+     "movieId": 27801,
+     "title": "Ong-Bak: The Thai Warrior (Ong Bak) (2003)",
+     "genres": "Action|Thriller"
+    },
+    {
+     "movieId": 6618,
+     "title": "Shaolin Soccer (Siu lam juk kau) (2001)",
+     "genres": "Action|Comedy"
+    },
+    {
+     "movieId": 3052,
+     "title": "Dogma (1999)",
+     "genres": "Adventure|Comedy|Fantasy"
+    },
+    {
+     "movieId": 3624,
+     "title": "Shanghai Noon (2000)",
+     "genres": "Action|Adventure|Comedy|Western"
+    },
+    {
+     "movieId": 6567,
+     "title": "Buffalo Soldiers (2001)",
+     "genres": "Comedy|Crime|Drama|War"
+    },
+    {
+     "movieId": 31685,
+     "title": "Hitch (2005)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 6242,
+     "title": "Ringu (Ring) (1998)",
+     "genres": "Horror|Mystery|Thriller"
+    },
+    {
+     "movieId": 2443,
+     "title": "Playing by Heart (1998)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 4643,
+     "title": "Planet of the Apes (2001)",
+     "genres": "Action|Adventure|Drama|Sci-Fi"
+    },
+    {
+     "movieId": 3489,
+     "title": "Hook (1991)",
+     "genres": "Adventure|Comedy|Fantasy"
+    },
+    {
+     "movieId": 2424,
+     "title": "You've Got Mail (1998)",
+     "genres": "Comedy|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 3578,
+     "title": "Gladiator (2000)",
+     "genres": "Action|Adventure|Drama"
+    },
+    {
+     "movieId": 4993,
+     "title": "Lord of the Rings: The Fellowship of the Ring, The (2001)",
+     "genres": "Adventure|Fantasy"
+    },
+    {
+     "movieId": 7153,
+     "title": "Lord of the Rings: The Return of the King, The (2003)",
+     "genres": "Action|Adventure|Drama|Fantasy"
+    },
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 5445,
+     "title": "Minority Report (2002)",
+     "genres": "Action|Crime|Mystery|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 2858,
+     "title": "American Beauty (1999)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 4963,
+     "title": "Ocean's Eleven (2001)",
+     "genres": "Crime|Thriller"
+    },
+    {
+     "movieId": 4886,
+     "title": "Monsters, Inc. (2001)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 6365,
+     "title": "Matrix Reloaded, The (2003)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller|IMAX"
+    },
+    {
+     "movieId": 6377,
+     "title": "Finding Nemo (2003)",
+     "genres": "Adventure|Animation|Children|Comedy"
+    }
+   ]
+  },
+  {
+   "userId": 35,
+   "recently_rated": [
+    {
+     "movieId": 11,
+     "title": "American President, The (1995)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 50,
+     "title": "Usual Suspects, The (1995)",
+     "genres": "Crime|Mystery|Thriller"
+    },
+    {
+     "movieId": 236,
+     "title": "French Kiss (1995)",
+     "genres": "Action|Comedy|Romance"
+    },
+    {
+     "movieId": 235,
+     "title": "Ed Wood (1994)",
+     "genres": "Comedy|Drama"
+    },
+    {
+     "movieId": 261,
+     "title": "Little Women (1994)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 62,
+     "title": "Mr. Holland's Opus (1995)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 237,
+     "title": "Forget Paris (1995)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 222,
+     "title": "Circle of Friends (1995)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 60,
+     "title": "Indian in the Cupboard, The (1995)",
+     "genres": "Adventure|Children|Fantasy"
+    },
+    {
+     "movieId": 342,
+     "title": "Muriel's Wedding (1994)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 590,
+     "title": "Dances with Wolves (1990)",
+     "genres": "Adventure|Drama|Western"
+    },
+    {
+     "movieId": 252,
+     "title": "I.Q. (1994)",
+     "genres": "Comedy|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 380,
+     "title": "True Lies (1994)",
+     "genres": "Action|Adventure|Comedy|Romance|Thriller"
+    },
+    {
+     "movieId": 457,
+     "title": "Fugitive, The (1993)",
+     "genres": "Thriller"
+    },
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)",
+     "genres": "Comedy|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 161,
+     "title": "Crimson Tide (1995)",
+     "genres": "Drama|Thriller|War"
+    },
+    {
+     "movieId": 153,
+     "title": "Batman Forever (1995)",
+     "genres": "Action|Adventure|Comedy|Crime"
+    },
+    {
+     "movieId": 454,
+     "title": "Firm, The (1993)",
+     "genres": "Drama|Thriller"
+    },
+    {
+     "movieId": 344,
+     "title": "Ace Ventura: Pet Detective (1994)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 349,
+     "title": "Clear and Present Danger (1994)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 588,
+     "title": "Aladdin (1992)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    }
+   ]
+  },
+  {
+   "userId": 36,
+   "recently_rated": [
+    {
+     "movieId": 5171,
+     "title": "Time Machine, The (2002)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 5093,
+     "title": "Collateral Damage (2002)",
+     "genres": "Action|Thriller"
+    },
+    {
+     "movieId": 4220,
+     "title": "Longest Yard, The (1974)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 3861,
+     "title": "Replacements, The (2000)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 3270,
+     "title": "Cutting Edge, The (1992)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 3766,
+     "title": "Missing in Action (1984)",
+     "genres": "Action|War"
+    },
+    {
+     "movieId": 3308,
+     "title": "Flamingo Kid, The (1984)",
+     "genres": "Comedy|Drama"
+    },
+    {
+     "movieId": 3066,
+     "title": "Tora! Tora! Tora! (1970)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 2269,
+     "title": "Indecent Proposal (1993)",
+     "genres": "Drama|Romance"
+    },
+    {
+     "movieId": 3347,
+     "title": "Never Cry Wolf (1983)",
+     "genres": "Adventure|Drama"
+    },
+    {
+     "movieId": 908,
+     "title": "North by Northwest (1959)",
+     "genres": "Action|Adventure|Mystery|Romance|Thriller"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)",
+     "genres": "Crime|Drama"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 858,
+     "title": "Godfather, The (1972)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 1193,
+     "title": "One Flew Over the Cuckoo's Nest (1975)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1213,
+     "title": "Goodfellas (1990)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 1221,
+     "title": "Godfather: Part II, The (1974)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 1207,
+     "title": "To Kill a Mockingbird (1962)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 1276,
+     "title": "Cool Hand Luke (1967)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 50,
+     "title": "Usual Suspects, The (1995)",
+     "genres": "Crime|Mystery|Thriller"
+    },
+    {
+     "movieId": 1304,
+     "title": "Butch Cassidy and the Sundance Kid (1969)",
+     "genres": "Action|Western"
+    },
+    {
+     "movieId": 2918,
+     "title": "Ferris Bueller's Day Off (1986)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 1259,
+     "title": "Stand by Me (1986)",
+     "genres": "Adventure|Drama"
+    }
+   ]
+  },
+  {
+   "userId": 37,
+   "recently_rated": [
+    {
+     "movieId": 231,
+     "title": "Dumb & Dumber (Dumb and Dumber) (1994)",
+     "genres": "Adventure|Comedy"
+    },
+    {
+     "movieId": 316,
+     "title": "Stargate (1994)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 349,
+     "title": "Clear and Present Danger (1994)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 457,
+     "title": "Fugitive, The (1993)",
+     "genres": "Thriller"
+    },
+    {
+     "movieId": 292,
+     "title": "Outbreak (1995)",
+     "genres": "Action|Drama|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 329,
+     "title": "Star Trek: Generations (1994)",
+     "genres": "Adventure|Drama|Sci-Fi"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 671,
+     "title": "Mystery Science Theater 3000: The Movie (1996)",
+     "genres": "Comedy|Sci-Fi"
+    },
+    {
+     "movieId": 1073,
+     "title": "Willy Wonka & the Chocolate Factory (1971)",
+     "genres": "Children|Comedy|Fantasy|Musical"
+    },
+    {
+     "movieId": 661,
+     "title": "James and the Giant Peach (1996)",
+     "genres": "Adventure|Animation|Children|Fantasy|Musical"
+    },
+    {
+     "movieId": 1061,
+     "title": "Sleepers (1996)",
+     "genres": "Thriller"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 589,
+     "title": "Terminator 2: Judgment Day (1991)",
+     "genres": "Action|Sci-Fi"
+    },
+    {
+     "movieId": 588,
+     "title": "Aladdin (1992)",
+     "genres": "Adventure|Animation|Children|Comedy|Musical"
+    },
+    {
+     "movieId": 161,
+     "title": "Crimson Tide (1995)",
+     "genres": "Drama|Thriller|War"
+    },
+    {
+     "movieId": 434,
+     "title": "Cliffhanger (1993)",
+     "genres": "Action|Adventure|Thriller"
+    },
+    {
+     "movieId": 364,
+     "title": "Lion King, The (1994)",
+     "genres": "Adventure|Animation|Children|Drama|Musical|IMAX"
+    },
+    {
+     "movieId": 454,
+     "title": "Firm, The (1993)",
+     "genres": "Drama|Thriller"
+    },
+    {
+     "movieId": 367,
+     "title": "Mask, The (1994)",
+     "genres": "Action|Comedy|Crime|Fantasy"
+    },
+    {
+     "movieId": 377,
+     "title": "Speed (1994)",
+     "genres": "Action|Romance|Thriller"
+    }
+   ]
+  },
+  {
+   "userId": 38,
+   "recently_rated": [
+    {
+     "movieId": 237,
+     "title": "Forget Paris (1995)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 273,
+     "title": "Mary Shelley's Frankenstein (Frankenstein) (1994)",
+     "genres": "Drama|Horror|Sci-Fi"
+    },
+    {
+     "movieId": 497,
+     "title": "Much Ado About Nothing (1993)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 466,
+     "title": "Hot Shots! Part Deux (1993)",
+     "genres": "Action|Comedy|War"
+    },
+    {
+     "movieId": 163,
+     "title": "Desperado (1995)",
+     "genres": "Action|Romance|Western"
+    },
+    {
+     "movieId": 246,
+     "title": "Hoop Dreams (1994)",
+     "genres": "Documentary"
+    },
+    {
+     "movieId": 468,
+     "title": "Englishman Who Went Up a Hill But Came Down a Mountain, The (1995)",
+     "genres": "Comedy|Romance"
+    },
+    {
+     "movieId": 342,
+     "title": "Muriel's Wedding (1994)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 552,
+     "title": "Three Musketeers, The (1993)",
+     "genres": "Action|Adventure|Comedy|Romance"
+    },
+    {
+     "movieId": 203,
+     "title": "To Wong Foo, Thanks for Everything! Julie Newmar (1995)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 376,
+     "title": "River Wild, The (1994)",
+     "genres": "Action|Thriller"
+    },
+    {
+     "movieId": 222,
+     "title": "Circle of Friends (1995)",
+     "genres": "Drama|Romance"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 344,
+     "title": "Ace Ventura: Pet Detective (1994)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 349,
+     "title": "Clear and Present Danger (1994)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 165,
+     "title": "Die Hard: With a Vengeance (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 316,
+     "title": "Stargate (1994)",
+     "genres": "Action|Adventure|Sci-Fi"
+    },
+    {
+     "movieId": 185,
+     "title": "Net, The (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 231,
+     "title": "Dumb & Dumber (Dumb and Dumber) (1994)",
+     "genres": "Adventure|Comedy"
+    },
+    {
+     "movieId": 34,
+     "title": "Babe (1995)",
+     "genres": "Children|Drama"
+    },
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 587,
+     "title": "Ghost (1990)",
+     "genres": "Comedy|Drama|Fantasy|Romance|Thriller"
+    },
+    {
+     "movieId": 589,
+     "title": "Terminator 2: Judgment Day (1991)",
+     "genres": "Action|Sci-Fi"
+    }
+   ]
+  },
+  {
+   "userId": 39,
+   "recently_rated": [
+    {
+     "movieId": 1213,
+     "title": "Goodfellas (1990)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)",
+     "genres": "Mystery|Thriller"
+    },
+    {
+     "movieId": 592,
+     "title": "Batman (1989)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 2912,
+     "title": "Limey, The (1999)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 3328,
+     "title": "Ghost Dog: The Way of the Samurai (1999)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 2580,
+     "title": "Go (1999)",
+     "genres": "Comedy|Crime"
+    },
+    {
+     "movieId": 1500,
+     "title": "Grosse Pointe Blank (1997)",
+     "genres": "Comedy|Crime|Romance"
+    },
+    {
+     "movieId": 1729,
+     "title": "Jackie Brown (1997)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 2391,
+     "title": "Simple Plan, A (1998)",
+     "genres": "Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 1073,
+     "title": "Willy Wonka & the Chocolate Factory (1971)",
+     "genres": "Children|Comedy|Fantasy|Musical"
+    },
+    {
+     "movieId": 1967,
+     "title": "Labyrinth (1986)",
+     "genres": "Adventure|Fantasy|Musical"
+    },
+    {
+     "movieId": 2174,
+     "title": "Beetlejuice (1988)",
+     "genres": "Comedy|Fantasy"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)",
+     "genres": "Action|Drama|War"
+    },
+    {
+     "movieId": 527,
+     "title": "Schindler's List (1993)",
+     "genres": "Drama|War"
+    },
+    {
+     "movieId": 1,
+     "title": "Toy Story (1995)",
+     "genres": "Adventure|Animation|Children|Comedy|Fantasy"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)",
+     "genres": "Crime|Drama"
+    },
+    {
+     "movieId": 750,
+     "title": "Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1964)",
+     "genres": "Comedy|War"
+    },
+    {
+     "movieId": 1240,
+     "title": "Terminator, The (1984)",
+     "genres": "Action|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 780,
+     "title": "Independence Day (a.k.a. ID4) (1996)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 1208,
+     "title": "Apocalypse Now (1979)",
+     "genres": "Action|Drama|War"
+    }
+   ]
+  },
+  {
+   "userId": 40,
+   "recently_rated": [
+    {
+     "movieId": 491,
+     "title": "Man Without a Face, The (1993)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 609,
+     "title": "Homeward Bound II: Lost in San Francisco (1996)",
+     "genres": "Adventure|Children"
+    },
+    {
+     "movieId": 383,
+     "title": "Wyatt Earp (1994)",
+     "genres": "Western"
+    },
+    {
+     "movieId": 362,
+     "title": "Jungle Book, The (1994)",
+     "genres": "Adventure|Children|Romance"
+    },
+    {
+     "movieId": 514,
+     "title": "Ref, The (1994)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 82,
+     "title": "Antonia's Line (Antonia) (1995)",
+     "genres": "Comedy|Drama"
+    },
+    {
+     "movieId": 228,
+     "title": "Destiny Turns on the Radio (1995)",
+     "genres": "Comedy"
+    },
+    {
+     "movieId": 199,
+     "title": "Umbrellas of Cherbourg, The (Parapluies de Cherbourg, Les) (1964)",
+     "genres": "Drama|Musical|Romance"
+    },
+    {
+     "movieId": 205,
+     "title": "Unstrung Heroes (1995)",
+     "genres": "Comedy|Drama"
+    },
+    {
+     "movieId": 126,
+     "title": "NeverEnding Story III, The (1994)",
+     "genres": "Adventure|Children|Fantasy"
+    },
+    {
+     "movieId": 121,
+     "title": "Boys of St. Vincent, The (1992)",
+     "genres": "Drama"
+    },
+    {
+     "movieId": 685,
+     "title": "It's My Party (1996)",
+     "genres": "Drama"
+    }
+   ],
+   "recommendations": [
+    {
+     "movieId": 161,
+     "title": "Crimson Tide (1995)",
+     "genres": "Drama|Thriller|War"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)",
+     "genres": "Comedy|Drama|Romance|War"
+    },
+    {
+     "movieId": 253,
+     "title": "Interview with the Vampire: The Vampire Chronicles (1994)",
+     "genres": "Drama|Horror"
+    },
+    {
+     "movieId": 349,
+     "title": "Clear and Present Danger (1994)",
+     "genres": "Action|Crime|Drama|Thriller"
+    },
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)",
+     "genres": "Action|Adventure|Sci-Fi|Thriller"
+    },
+    {
+     "movieId": 185,
+     "title": "Net, The (1995)",
+     "genres": "Action|Crime|Thriller"
+    },
+    {
+     "movieId": 500,
+     "title": "Mrs. Doubtfire (1993)",
+     "genres": "Comedy|Drama"
+    },
+    {
+     "movieId": 539,
+     "title": "Sleepless in Seattle (1993)",
+     "genres": "Comedy|Drama|Romance"
+    },
+    {
+     "movieId": 377,
+     "title": "Speed (1994)",
+     "genres": "Action|Romance|Thriller"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)",
+     "genres": "Crime|Horror|Thriller"
+    }
+   ]
+  }
+ ],
+ "similar": [
+  {
+   "movie": {
+    "movieId": 356,
+    "title": "Forrest Gump (1994)"
+   },
+   "also_liked": [
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)"
+    },
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)"
+    },
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)"
+    },
+    {
+     "movieId": 150,
+     "title": "Apollo 13 (1995)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 318,
+    "title": "Shawshank Redemption, The (1994)"
+   },
+   "also_liked": [
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)"
+    },
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)"
+    },
+    {
+     "movieId": 50,
+     "title": "Usual Suspects, The (1995)"
+    },
+    {
+     "movieId": 527,
+     "title": "Schindler's List (1993)"
+    },
+    {
+     "movieId": 2959,
+     "title": "Fight Club (1999)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 296,
+    "title": "Pulp Fiction (1994)"
+   },
+   "also_liked": [
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)"
+    },
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)"
+    },
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)"
+    },
+    {
+     "movieId": 50,
+     "title": "Usual Suspects, The (1995)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 593,
+    "title": "Silence of the Lambs, The (1991)"
+   },
+   "also_liked": [
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)"
+    },
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)"
+    },
+    {
+     "movieId": 47,
+     "title": "Seven (a.k.a. Se7en) (1995)"
+    },
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)"
+    },
+    {
+     "movieId": 457,
+     "title": "Fugitive, The (1993)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 2571,
+    "title": "Matrix, The (1999)"
+   },
+   "also_liked": [
+    {
+     "movieId": 2959,
+     "title": "Fight Club (1999)"
+    },
+    {
+     "movieId": 1196,
+     "title": "Star Wars: Episode V - The Empire Strikes Back (1980)"
+    },
+    {
+     "movieId": 260,
+     "title": "Star Wars: Episode IV - A New Hope (1977)"
+    },
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)"
+    },
+    {
+     "movieId": 2762,
+     "title": "Sixth Sense, The (1999)"
+    },
+    {
+     "movieId": 4993,
+     "title": "Lord of the Rings: The Fellowship of the Ring, The (2001)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 260,
+    "title": "Star Wars: Episode IV - A New Hope (1977)"
+   },
+   "also_liked": [
+    {
+     "movieId": 1196,
+     "title": "Star Wars: Episode V - The Empire Strikes Back (1980)"
+    },
+    {
+     "movieId": 1210,
+     "title": "Star Wars: Episode VI - Return of the Jedi (1983)"
+    },
+    {
+     "movieId": 1198,
+     "title": "Raiders of the Lost Ark (Indiana Jones and the Raiders of the Lost Ark) (1981)"
+    },
+    {
+     "movieId": 2571,
+     "title": "Matrix, The (1999)"
+    },
+    {
+     "movieId": 1291,
+     "title": "Indiana Jones and the Last Crusade (1989)"
+    },
+    {
+     "movieId": 2628,
+     "title": "Star Wars: Episode I - The Phantom Menace (1999)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 480,
+    "title": "Jurassic Park (1993)"
+   },
+   "also_liked": [
+    {
+     "movieId": 589,
+     "title": "Terminator 2: Judgment Day (1991)"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)"
+    },
+    {
+     "movieId": 377,
+     "title": "Speed (1994)"
+    },
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)"
+    },
+    {
+     "movieId": 457,
+     "title": "Fugitive, The (1993)"
+    },
+    {
+     "movieId": 592,
+     "title": "Batman (1989)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 110,
+    "title": "Braveheart (1995)"
+   },
+   "also_liked": [
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)"
+    },
+    {
+     "movieId": 589,
+     "title": "Terminator 2: Judgment Day (1991)"
+    },
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)"
+    },
+    {
+     "movieId": 457,
+     "title": "Fugitive, The (1993)"
+    },
+    {
+     "movieId": 380,
+     "title": "True Lies (1994)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 589,
+    "title": "Terminator 2: Judgment Day (1991)"
+   },
+   "also_liked": [
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)"
+    },
+    {
+     "movieId": 1240,
+     "title": "Terminator, The (1984)"
+    },
+    {
+     "movieId": 110,
+     "title": "Braveheart (1995)"
+    },
+    {
+     "movieId": 377,
+     "title": "Speed (1994)"
+    },
+    {
+     "movieId": 592,
+     "title": "Batman (1989)"
+    },
+    {
+     "movieId": 457,
+     "title": "Fugitive, The (1993)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 527,
+    "title": "Schindler's List (1993)"
+   },
+   "also_liked": [
+    {
+     "movieId": 318,
+     "title": "Shawshank Redemption, The (1994)"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)"
+    },
+    {
+     "movieId": 593,
+     "title": "Silence of the Lambs, The (1991)"
+    },
+    {
+     "movieId": 296,
+     "title": "Pulp Fiction (1994)"
+    },
+    {
+     "movieId": 2028,
+     "title": "Saving Private Ryan (1998)"
+    },
+    {
+     "movieId": 50,
+     "title": "Usual Suspects, The (1995)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 2959,
+    "title": "Fight Club (1999)"
+   },
+   "also_liked": [
+    {
+     "movieId": 2571,
+     "title": "Matrix, The (1999)"
+    },
+    {
+     "movieId": 4226,
+     "title": "Memento (2000)"
+    },
+    {
+     "movieId": 4993,
+     "title": "Lord of the Rings: The Fellowship of the Ring, The (2001)"
+    },
+    {
+     "movieId": 2762,
+     "title": "Sixth Sense, The (1999)"
+    },
+    {
+     "movieId": 7153,
+     "title": "Lord of the Rings: The Return of the King, The (2003)"
+    },
+    {
+     "movieId": 6874,
+     "title": "Kill Bill: Vol. 1 (2003)"
+    }
+   ]
+  },
+  {
+   "movie": {
+    "movieId": 1,
+    "title": "Toy Story (1995)"
+   },
+   "also_liked": [
+    {
+     "movieId": 780,
+     "title": "Independence Day (a.k.a. ID4) (1996)"
+    },
+    {
+     "movieId": 480,
+     "title": "Jurassic Park (1993)"
+    },
+    {
+     "movieId": 356,
+     "title": "Forrest Gump (1994)"
+    },
+    {
+     "movieId": 260,
+     "title": "Star Wars: Episode IV - A New Hope (1977)"
+    },
+    {
+     "movieId": 648,
+     "title": "Mission: Impossible (1996)"
+    },
+    {
+     "movieId": 1210,
+     "title": "Star Wars: Episode VI - Return of the Jedi (1983)"
+    }
+   ]
+  }
+ ]
+}
